@@ -346,7 +346,8 @@
   },
   {
     "draft": "drafts/nighttime-tornadoes-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-11-28T22:03:28.088833Z"
   },
   {
     "draft": "drafts/severe-weather-risk-categories-2026-11-23.md",
