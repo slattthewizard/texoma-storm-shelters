@@ -351,7 +351,8 @@
   },
   {
     "draft": "drafts/severe-weather-risk-categories-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-11-29T22:03:56.335935Z"
   },
   {
     "draft": "drafts/enhanced-fujita-scale-2026-11-23.md",
