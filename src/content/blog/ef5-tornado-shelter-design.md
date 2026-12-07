@@ -2,7 +2,7 @@
 title: "Designing for an EF5 Tornado: How Storm Shelters Withstand Extreme Winds"
 navTitle: "Designing for an EF5 Tornado:"
 metaTitle: "EF5 Tornado Shelter Design & Strength | Texoma Storm Shelters"
-metaDescription: "Understand how EF5 tornado shelters are designed to withstand extreme winds and debris. Texoma Storm Shelters provides FEMA-compliant safe rooms in Sherman, TX & North Texas. Get a free estimate today!"
+metaDescription: "How storm shelters are designed for EF5-level winds and debris: the FEMA P-320 and ICC 500 test criteria, anchoring, doors, and what to ask a manufacturer."
 primaryKeyword: "ef5 tornado shelter"
 secondaryKeywords: "storm shelter installation, safe room cost, FEMA safe room texas, tornado shelter sherman"
 publishedDate: "2026-08-22"

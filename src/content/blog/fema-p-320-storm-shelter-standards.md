@@ -2,7 +2,7 @@
 title: "Understanding FEMA P-320: The Standard for Residential Storm Shelters"
 navTitle: "Understanding FEMA P-320: The"
 metaTitle: "FEMA P-320 Storm Shelter Standards for North Texas Homes"
-metaDescription: "Understand FEMA P-320 guidelines for residential storm shelters in North Texas. Learn about design, installation, and how to choose a compliant safe room. Get a free estimate today."
+metaDescription: "Understand FEMA P-320 guidelines for residential storm shelters in North Texas. Learn about design, installation, and how to choose a compliant safe room."
 primaryKeyword: "fema p 320 storm shelter"
 secondaryKeywords: "storm shelter installation, safe room cost, FEMA safe room texas, tornado shelter sherman"
 publishedDate: "2026-08-13"

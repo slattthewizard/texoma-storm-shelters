@@ -2,7 +2,7 @@
 title: "What is ICC-500? Commercial and Community Safe Room Requirements"
 navTitle: "What is ICC-500? Commercial"
 metaTitle: "ICC-500 Safe Room Requirements for North Texas Facilities"
-metaDescription: "Understand ICC-500 standards for commercial and community safe rooms in North Texas. Texoma Storm Shelters provides compliant, life-saving installations. Get a free estimate today."
+metaDescription: "ICC 500 safe room requirements for commercial and community shelters in North Texas: design wind speeds, occupancy, testing, and when the code applies."
 primaryKeyword: "icc 500 safe room"
 secondaryKeywords: "storm shelter installation, safe room cost, FEMA safe room texas, tornado shelter sherman"
 publishedDate: "2026-08-29"
@@ -81,7 +81,7 @@ The cost of an **ICC 500 safe room** varies significantly based on its size, con
 ### Factors Influencing Cost
 
 *   **Size and Capacity:** Larger safe rooms designed for more occupants naturally cost more due to increased material and labor requirements.
-*   **Construction Type:** Whether it's an above-ground, underground, or garage-floor shelter, and if it's integrated into new construction or a retrofit, impacts the complexity and cost. For detailed comparisons, explore /above-ground-safe-rooms/ and /underground-storm-shelters/.
+*   **Construction Type:** Whether it's an above-ground, underground, or garage-floor shelter, and if it's integrated into new construction or a retrofit, impacts the complexity and cost. For detailed comparisons, explore [above ground safe rooms](/above-ground-safe-rooms/) and [underground storm shelters](/underground-storm-shelters/).
 *   **Materials:** High-strength steel, reinforced concrete, and specialized missile-resistant components are more expensive than standard building materials.
 *   **Foundation and Anchoring:** The type of foundation required and the complexity of anchoring a large structure securely can add to the cost.
 *   **Ventilation and Utilities:** While basic ventilation is required, advanced systems, emergency lighting, and provisions for communication can increase the overall price.
@@ -104,11 +104,11 @@ Here is a general cost breakdown for a mid-sized commercial ICC 500 compliant sa
 | **Permits & Inspections**     | $1,000 - $5,000      | Local building permits, third-party inspections for compliance.         |
 | **Total Estimated Cost**      | **$127,000 - $395,000** | For a 50-75 person commercial ICC 500 safe room.                        |
 
-For a more personalized estimate tailored to your specific project in Sherman, Denison, or anywhere in North Texas, contact Texoma Storm Shelters. We offer transparent pricing and detailed written estimates. You can also visit our /storm-shelter-cost/ page for more general pricing information.
+For a more personalized estimate tailored to your specific project in Sherman, Denison, or anywhere in North Texas, contact Texoma Storm Shelters. We offer transparent pricing and detailed written estimates. You can also visit our [storm shelter cost](/storm-shelter-cost/) page for more general pricing information.
 
 ### Rebates and Financing Options
 
-To encourage the installation of storm shelters, various programs may be available. Grayson County, for example, has offered storm shelter rebates in the past, which can help offset a portion of the cost for compliant shelters. Federal grants, often administered through FEMA, can also provide significant funding for community and commercial safe rooms. We stay informed about these opportunities and can guide you on potential rebates like the /blog/grayson-county-storm-shelter-rebate/ program or /blog/federal-storm-shelter-grants/. Exploring /blog/storm-shelter-financing-options/ can also help manage the investment.
+To encourage the installation of storm shelters, various programs may be available. Grayson County, for example, has offered storm shelter rebates in the past, which can help offset a portion of the cost for compliant shelters. Federal grants, often administered through FEMA, can also provide significant funding for community and commercial safe rooms. We stay informed about these opportunities and can guide you on potential rebates like the [Grayson County storm shelter rebate](/blog/grayson-county-storm-shelter-rebate/) program or [federal storm shelter grants](/blog/federal-storm-shelter-grants/). Exploring [storm shelter financing options](/blog/storm-shelter-financing-options/) can also help manage the investment.
 
 ## The Installation Process for an ICC 500 Compliant Safe Room
 
@@ -145,7 +145,7 @@ The first step is to accurately determine the maximum number of people who will 
 ### Evaluate Location and Space
 
 *   **New Construction vs. Retrofit:** Are you building a new facility where a safe room can be integrated into the design, or do you need to add one to an existing building? New construction often allows for more flexibility and cost-efficiency.
-*   **Above-Ground vs. Underground:** While underground shelters offer excellent protection, above-ground safe rooms are often more practical for commercial settings, especially when considering accessibility and integration into existing structures. Our /commercial-storm-shelters/ page provides more details on various options.
+*   **Above-Ground vs. Underground:** While underground shelters offer excellent protection, above-ground safe rooms are often more practical for commercial settings, especially when considering accessibility and integration into existing structures. Our [commercial storm shelters](/commercial-storm-shelters/) page provides more details on various options.
 *   **Dedicated vs. Multi-Purpose:** Can the safe room serve a dual purpose, such as a conference room or storage area during normal operations, or does it need to be a standalone, dedicated shelter? Multi-purpose designs can make the investment more practical.
 
 ### Consider Your Budget and Funding Options

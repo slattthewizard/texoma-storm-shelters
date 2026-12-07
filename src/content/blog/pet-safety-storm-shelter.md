@@ -2,7 +2,7 @@
 title: "Keeping Pets Safe in Your Storm Shelter During a Tornado"
 navTitle: "Keeping Pets Safe in Your"
 metaTitle: "Keeping Pets Safe in Your Storm Shelter During a Tornado"
-metaDescription: "Learn how to keep your pets safe in a storm shelter during a tornado with expert tips from Texoma Storm Shelters. Protect your whole family, furry friends included. Get a free estimate today."
+metaDescription: "Learn how to keep your pets safe in a storm shelter during a tornado with expert tips from Texoma Storm Shelters."
 primaryKeyword: "pets in storm shelter"
 secondaryKeywords: "storm shelter installation, safe room cost, FEMA safe room texas, tornado shelter sherman"
 publishedDate: "2026-08-31"
@@ -54,13 +54,13 @@ Here is a breakdown of what to include:
 | Current Photos           | Recent photos of your pet, helpful for identification if separated.                                                                                                             | N/A                      |
 | Medical Records          | Copies of vaccination records, medical history, and veterinarian contact information.                                                                                           | N/A                      |
 
-Remember to rotate food and water supplies every six months to ensure freshness. For a more detailed look at preparing your family's emergency kit, check out our blog post on [/blog/emergency-kit-storm-shelter/](/blog/emergency-kit-storm-shelter/).
+Remember to rotate food and water supplies every six months to ensure freshness. For a more detailed look at preparing your family's emergency kit, check out our blog post on [emergency kit storm shelter](/blog/emergency-kit-storm-shelter/).
 
 ### Practice Drills
 
 Regular practice drills are not just for humans. Conduct mock drills where you gather your pets and essential supplies and move into your storm shelter. This helps your pets become accustomed to the routine and the shelter environment. It also allows you to identify any challenges or areas for improvement in your emergency plan. Make these drills calm and positive experiences.
 
-If you are still considering a storm shelter for your home in Texoma, don't wait for the next severe weather threat. Contact Texoma Storm Shelters today for a free written estimate. Call us at (903) 884-7210 to discuss options like an [/above-ground-safe-rooms/](/above-ground-safe-rooms/) or [/underground-storm-shelters/]().
+If you are still considering a storm shelter for your home in Texoma, don't wait for the next severe weather threat. Contact Texoma Storm Shelters today for a free written estimate. Call us at (903) 884-7210 to discuss options like an [above-ground safe room](/above-ground-safe-rooms/) or [underground storm shelter](/underground-storm-shelters/).
 
 ## Keeping Pets Calm and Secure During a Storm in the Shelter
 
@@ -76,7 +76,7 @@ Pets are highly sensitive to their owners' emotions. Remain calm yourself to hel
 
 ### Addressing Potty Needs
 
-Depending on the duration of your stay in the shelter, your pet might need to relieve themselves. For dogs, pet waste bags are crucial. For cats, a small, covered travel litter box can be used. Be prepared to clean up immediately and thoroughly to maintain hygiene within the confined space. Proper ventilation in your storm shelter, as discussed in our [/blog/storm-shelter-ventilation/](/blog/storm-shelter-ventilation/) post, is also important for air quality.
+Depending on the duration of your stay in the shelter, your pet might need to relieve themselves. For dogs, pet waste bags are crucial. For cats, a small, covered travel litter box can be used. Be prepared to clean up immediately and thoroughly to maintain hygiene within the confined space. Proper ventilation in your storm shelter, as discussed in our [storm shelter ventilation](/blog/storm-shelter-ventilation/) post, is also important for air quality.
 
 ### Interaction and Monitoring
 
@@ -93,7 +93,7 @@ Above-ground safe rooms are installed inside your home, often in a garage or an 
 *   **Pros for pets:** Easy accessibility for pets with mobility issues or those who are anxious about confined spaces. They often offer more generous interior space compared to underground options, allowing for larger carriers or multiple pets. Integration into your home means a familiar environment, which can reduce pet stress.
 *   **Considerations:** Requires available space within your home. The cost can vary depending on size and features.
 
-You can learn more about these options on our [/above-ground-safe-rooms/](/above-ground-safe-rooms/) page.
+You can learn more about these options on our [above ground safe rooms](/above-ground-safe-rooms/) page.
 
 ### Underground Storm Shelters
 
@@ -102,7 +102,7 @@ Underground storm shelters are installed below ground, typically in your yard. T
 *   **Pros for pets:** Excellent protection from severe weather. The earth provides natural sound dampening, which can be beneficial for noise-sensitive pets during a storm.
 *   **Considerations:** Requires pets to navigate stairs, which might be challenging for older, injured, or very small animals. The entry can feel more confined. Space might be more limited than an above-ground option.
 
-Explore our range of [/underground-storm-shelters/](/underground-storm-shelters/) for more information.
+Explore our range of [underground storm shelters](/underground-storm-shelters/) for more information.
 
 ### Garage Floor Shelters
 
@@ -139,7 +139,7 @@ The post-storm environment can be frightening and disorienting for pets. Familia
 
 ### Seeking Assistance
 
-If your home is severely damaged, you may need to rely on temporary shelter or assistance. Many emergency shelters cannot accommodate pets beyond service animals. Research pet-friendly accommodations or local animal welfare organizations that offer temporary pet sheltering services in advance. Having your pet's medical records and a recent photo will be essential if you need to seek outside help. For more general storm shelter preparation advice, you can review our [/blog/storm-shelter-prep/](/blog/storm-shelter-prep/) article.
+If your home is severely damaged, you may need to rely on temporary shelter or assistance. Many emergency shelters cannot accommodate pets beyond service animals. Research pet-friendly accommodations or local animal welfare organizations that offer temporary pet sheltering services in advance. Having your pet's medical records and a recent photo will be essential if you need to seek outside help. For more general storm shelter preparation advice, you can review our [storm shelter prep](/blog/storm-shelter-prep/) article.
 
 ## Frequently Asked Questions
 

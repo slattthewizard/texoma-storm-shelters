@@ -2,7 +2,7 @@
 title: "Getting Your Storm Shelter Ready for Tornado Season in North Texas"
 navTitle: "Getting Your Storm Shelter"
 metaTitle: "Storm Shelter Preparation for North Texas Tornado Season"
-metaDescription: "Ensure your storm shelter is ready for tornado season in North Texas. Learn essential preparation steps, maintenance, and expert tips from Texoma Storm Shelters. Get a free estimate today!"
+metaDescription: "Get your storm shelter ready for North Texas tornado season: a pre-season check, supplies, a family plan, and what to do when a warning is issued."
 primaryKeyword: "storm shelter preparation"
 secondaryKeywords: "storm shelter installation, safe room cost, FEMA safe room texas, tornado shelter sherman"
 publishedDate: "2026-09-20"
@@ -46,7 +46,7 @@ Begin with a visual inspection of your shelter's exterior and interior. Look for
 Proper ventilation is crucial for comfort and safety, especially during extended stays.
 
 *   **Clear Vents:** Ensure all exterior and interior vents are free from obstructions like leaves, debris, or insect nests. Clean any filters if present.
-*   **Air Quality Monitors:** Consider having a battery-powered carbon monoxide detector, particularly for shelters that might be sealed for hours. Proper air circulation helps prevent stale air and potential buildup of harmful gases. Learn more about maintaining optimal air quality in our post on /blog/storm-shelter-ventilation/.
+*   **Air Quality Monitors:** Consider having a battery-powered carbon monoxide detector, particularly for shelters that might be sealed for hours. Proper air circulation helps prevent stale air and potential buildup of harmful gases. Learn more about maintaining optimal air quality in our post on [storm shelter ventilation](/blog/storm-shelter-ventilation/).
 
 ### Water Intrusion Prevention
 
@@ -54,7 +54,7 @@ Water is a common enemy of underground shelters. Even above-ground units can exp
 
 *   **Exterior Drainage:** For underground shelters, ensure the area around the entrance or access point is graded to direct water away. Clear any nearby gutters or downspouts.
 *   **Interior Inspection:** Look for any signs of water leaks, dampness, or mold inside the shelter. Address small leaks immediately to prevent larger problems.
-*   **Sump Pump Test:** If your underground shelter has a sump pump, test it to ensure it's operational. Pour a bucket of water into the sump pit to activate it. Check the battery backup on the pump if applicable. Our blog post on /blog/water-in-storm-shelter/ offers more in-depth advice.
+*   **Sump Pump Test:** If your underground shelter has a sump pump, test it to ensure it's operational. Pour a bucket of water into the sump pit to activate it. Check the battery backup on the pump if applicable. Our blog post on [water in storm shelter](/blog/water-in-storm-shelter/) offers more in-depth advice.
 
 ### Emergency Kit Review
 
@@ -78,7 +78,7 @@ The path to your shelter must be clear and unobstructed at all times.
 
 Beyond the basic structural checks, the mechanical and electrical components of your storm shelter require specific attention. These systems contribute directly to the safety and habitability of your shelter during an emergency.
 
-Many modern storm shelters, whether they are /above-ground-safe-rooms/ or /underground-storm-shelters/, include features like powered ventilation fans, lighting, and even charging ports. All these rely on a reliable power source.
+Many modern storm shelters, whether they are [above ground safe rooms](/above-ground-safe-rooms/) or [underground storm shelters](/underground-storm-shelters/), include features like powered ventilation fans, lighting, and even charging ports. All these rely on a reliable power source.
 
 *   **Battery Backups:** For any powered systems, such as ventilation fans or interior lights, test their battery backups. Ensure batteries are fully charged and replace them according to manufacturer recommendations, typically every 3-5 years.
 *   **Lighting Systems:** Test all interior lights. Consider adding battery-operated LED strips for additional, long-lasting illumination.
@@ -118,7 +118,7 @@ While many **storm shelter preparation** tasks can be done by homeowners, there 
 *   **Code Compliance:** Confirming your shelter still meets current FEMA P-320 and ICC-500 guidelines, especially if components have aged or local codes have updated.
 *   **Emergency Kit Review:** Offering guidance on maintaining and updating your emergency supplies.
 
-Consider the community center in Van Alstyne, which hosts a large /commercial-storm-shelters/ unit for public use. Recognizing their responsibility to the community, they schedule an annual professional inspection with Texoma Storm Shelters. Last year, our team identified a minor issue with a ventilation fan motor that was drawing too much power and could have failed during an extended use. We replaced the motor and recalibrated the system, a critical fix that cost approximately $3,000 but ensured the shelter remained fully operational for any large-scale emergency. This proactive approach not only ensured safety but also demonstrated their commitment to public welfare.
+Consider the community center in Van Alstyne, which hosts a large [commercial storm shelters](/commercial-storm-shelters/) unit for public use. Recognizing their responsibility to the community, they schedule an annual professional inspection with Texoma Storm Shelters. Last year, our team identified a minor issue with a ventilation fan motor that was drawing too much power and could have failed during an extended use. We replaced the motor and recalibrated the system, a critical fix that cost approximately $3,000 but ensured the shelter remained fully operational for any large-scale emergency. This proactive approach not only ensured safety but also demonstrated their commitment to public welfare.
 
 Here's a comparison of common storm shelter maintenance tasks:
 
@@ -128,9 +128,9 @@ Here's a comparison of common storm shelter maintenance tasks:
 | **Ventilation Check**   | Clear vents, replace basic filters. (Low effort, $10-$30) | Fan motor check, filter replacement, air quality assessment. (Medium effort, $100-$300) | Crucial for air quality and comfort.                        |
 | **Waterproofing**       | Inspect for leaks, clear drainage. (Low effort, $0) | Sealant application, sump pump test/repair, drainage assessment. (Medium effort, $200-$600) | Prevents costly water damage.                               |
 | **Door/Hatch Function** | Lubricate hinges, test latch. (Low effort, $5-$15) | Adjust alignment, repair/replace faulty mechanisms. (Low effort, $75-$200) | Ensures quick, secure entry/exit.                           |
-| **Emergency Kit**       | Check dates, restock. (Low effort, variable cost)   | Guidance on optimal contents, storage solutions. (Low effort, $0-$50) | Always keep current. Read more at /blog/emergency-kit-storm-shelter/. |
+| **Emergency Kit**       | Check dates, restock. (Low effort, variable cost)   | Guidance on optimal contents, storage solutions. (Low effort, $0-$50) | Always keep current. Read more at [emergency kit storm shelter](/blog/emergency-kit-storm-shelter/). |
 
- We offer free written estimates for all our services, from routine maintenance to new installations of /garage-floor-shelters/ and beyond.
+ We offer free written estimates for all our services, from routine maintenance to new installations of [garage floor shelters](/garage-floor-shelters/) and beyond.
 
 ## Your Emergency Plan: Beyond the Shelter Itself
 
@@ -148,7 +148,7 @@ Your furry family members also need a plan.
 
 *   **Pet Carrier:** Have a sturdy, easily accessible pet carrier for each animal.
 *   **Pet Supplies:** Include pet food, water, medications, and a leash in your shelter's emergency kit.
-*   **Identification:** Ensure pets wear current ID tags. Read more about protecting your pets in our article on /blog/pet-safety-storm-shelter/.
+*   **Identification:** Ensure pets wear current ID tags. Read more about protecting your pets in our article on [pet safety storm shelter](/blog/pet-safety-storm-shelter/).
 
 ### Post-Storm Considerations
 

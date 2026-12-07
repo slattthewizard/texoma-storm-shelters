@@ -93,7 +93,7 @@ The cost of a storm shelter for a new home build can vary significantly based on
 | **Underground Storm Shelter** | $5,000 - $10,000                 | Discreet, excellent protection, can be installed with foundation. |
 | **Garage Floor Shelter**  | $5,500 - $9,500                  | Hidden, convenient, efficient installation with new slab.         |
 
-These figures include professional installation by Texoma Storm Shelters, ensuring your shelter meets rigorous safety standards. The final price depends on specific dimensions, custom features, and site-specific considerations. We provide free, transparent written estimates to help you plan your budget effectively. You can learn more about specific pricing on our [/storm-shelter-cost/](/storm-shelter-cost/) page.
+These figures include professional installation by Texoma Storm Shelters, ensuring your shelter meets rigorous safety standards. The final price depends on specific dimensions, custom features, and site-specific considerations. We provide free, transparent written estimates to help you plan your budget effectively. You can learn more about specific pricing on our [storm shelter cost](/storm-shelter-cost/) page.
 
 ### Leveraging Rebates and Financial Assistance
 

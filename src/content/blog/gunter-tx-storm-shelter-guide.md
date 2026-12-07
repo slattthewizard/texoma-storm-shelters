@@ -45,7 +45,7 @@ Above-ground safe rooms are increasingly popular, especially for homes where und
 *   **Visibility:** You can see who is entering and exiting your shelter, which can be a comfort during a storm.
 *   **Quick Access:** No need to go outside or open an exterior door to reach safety.
 
-For more details on these robust units, visit our service page on [/above-ground-safe-rooms/](/above-ground-safe-rooms/).
+For more details on these robust units, visit our service page on [above ground safe rooms](/above-ground-safe-rooms/).
 
 ### Underground Storm Shelters
 
@@ -65,7 +65,7 @@ A specific type of underground shelter, garage floor shelters, are installed dir
 *   **Space-Saving:** Does not occupy valuable floor space in your garage or yard.
 *   **Discreet:** Blends seamlessly with the garage floor when closed.
 
-You can learn more about these convenient options on our [/garage-floor-shelters/](/garage-floor-shelters/) page.
+You can learn more about these convenient options on our [garage floor shelters](/garage-floor-shelters/) page.
 
 ### Commercial Storm Shelters
 
@@ -90,7 +90,7 @@ Proper placement considers ease of access during a storm, proximity to the main 
 
 ### Permitting and Local Codes
 
-In Grayson County and Gunter, building permits are typically required for storm shelter installations. These permits ensure that the construction meets local safety and structural codes. Texoma Storm Shelters handles the necessary permitting process, ensuring your installation is fully compliant. We are well-versed in local regulations and work to make the process smooth for you. Understanding the local codes is part of our commitment to safety and transparency. For more information on local requirements, see our blog post on [/blog/grayson-county-storm-shelter-codes/](/blog/grayson-county-storm-shelter-codes/).
+In Grayson County and Gunter, building permits are typically required for storm shelter installations. These permits ensure that the construction meets local safety and structural codes. Texoma Storm Shelters handles the necessary permitting process, ensuring your installation is fully compliant. We are well-versed in local regulations and work to make the process smooth for you. Understanding the local codes is part of our commitment to safety and transparency. For more information on local requirements, see our blog post on [Grayson County storm shelter codes](/blog/grayson-county-storm-shelter-codes/).
 
 ### Installation Process and Timeline
 
@@ -118,14 +118,14 @@ Here is a general breakdown of typical costs for residential storm shelters:
 
 *These are approximate ranges and can fluctuate based on specific features, site conditions, and material costs.*
 
-For a more detailed breakdown of factors influencing cost, review our [/storm-shelter-cost/](/storm-shelter-cost/) page.
+For a more detailed breakdown of factors influencing cost, review our [storm shelter cost](/storm-shelter-cost/) page.
 
 ### Rebates and Grants
 
 Various programs at local, state, and federal levels may offer rebates or grants for storm shelter installation. These programs aim to encourage homeowners to enhance their severe weather preparedness. While availability can vary, it is always worth investigating.
 
 *   **FEMA Hazard Mitigation Grant Program (HMGP):** FEMA often provides funding to states, which then allocate funds to local communities for hazard mitigation projects, including storm shelters. These are competitive and often have specific application periods.
-*   **Local and State Programs:** Sometimes, county or city governments or specific state initiatives offer assistance. For residents in Grayson County, keeping an eye on announcements from local emergency management agencies is a good practice. We often share information on available programs on our blog, such as tips for [/blog/storm-shelter-rebate-application-tips/](/blog/storm-shelter-rebate-application-tips/).
+*   **Local and State Programs:** Sometimes, county or city governments or specific state initiatives offer assistance. For residents in Grayson County, keeping an eye on announcements from local emergency management agencies is a good practice. We often share information on available programs on our blog, such as tips for [storm shelter rebate application tips](/blog/storm-shelter-rebate-application-tips/).
 
 Texoma Storm Shelters can guide you on potential rebate opportunities and help ensure your shelter meets the necessary specifications for program eligibility.
 
@@ -146,7 +146,7 @@ Choosing the right installer for your storm shelters in Gunter, TX, is as import
 
 *   **Local Expertise:** We live and work in the Texoma region. We understand the local soil conditions, building codes, and community needs, ensuring installations are appropriate for our specific environment.
  This protects both our team and your property throughout the installation process. You never have to worry about liability when you work with us.
-*   **FEMA P-320 and ICC-500 Compliance:** Every storm shelter we install meets or exceeds the stringent design and construction requirements outlined by FEMA P-320 and ICC-500. These standards are crucial for ensuring a shelter can truly withstand the forces of an EF5 tornado. For more on these standards, see our blog on [/blog/fema-p-320-storm-shelter-standards/](/blog/fema-p-320-storm-shelter-standards/).
+*   **FEMA P-320 and ICC-500 Compliance:** Every storm shelter we install meets or exceeds the stringent design and construction requirements outlined by FEMA P-320 and ICC-500. These standards are crucial for ensuring a shelter can truly withstand the forces of an EF5 tornado. For more on these standards, see our blog on [FEMA P-320 storm shelter standards](/blog/fema-p-320-storm-shelter-standards/).
 *   **Transparent Pricing:** We provide free, detailed written estimates upfront. You will understand all costs involved without hidden fees or surprises. We also offer guidance on potential rebates and financing.
  This reflects our dedication to being there when you need us most.
 *   **Practical and Reassuring Voice:** Our team communicates clearly, providing straightforward information and practical advice without jargon. We are here to answer your questions and alleviate concerns.
@@ -206,7 +206,7 @@ Your storm shelter should always be stocked with an emergency kit, ready for imm
 *   **Comfort items:** Books, small toys for children.
 *   **Identification and copies of important documents:** In a waterproof bag.
 
-For a detailed list and more tips, refer to our blog post on [/blog/emergency-kit-storm-shelter/](/blog/emergency-kit-storm-shelter/).
+For a detailed list and more tips, refer to our blog post on [emergency kit storm shelter](/blog/emergency-kit-storm-shelter/).
 
 ### Shelter Maintenance Tips
 

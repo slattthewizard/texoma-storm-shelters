@@ -2,7 +2,7 @@
 title: "FEMA P-361: Guidelines for Community Safe Rooms and Public Shelters"
 navTitle: "FEMA P-361: Guidelines for"
 metaTitle: "FEMA P-361 Guidelines for Community Safe Rooms & Public Shelters"
-metaDescription: "Understand FEMA P-361 guidelines for community safe rooms and public shelters in North Texas. Texoma Storm Shelters offers expert installation for certified protection. Get a free estimate today."
+metaDescription: "Understand FEMA P-361 guidelines for community safe rooms and public shelters in North Texas."
 primaryKeyword: "fema p 361"
 secondaryKeywords: "storm shelter installation, safe room cost, FEMA safe room texas, tornado shelter sherman"
 publishedDate: "2026-08-26"

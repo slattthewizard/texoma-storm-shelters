@@ -2,7 +2,7 @@
 title: "Sherman, TX Tornado History: Understanding Local Severe Weather Risks"
 navTitle: ", TX Tornado History:"
 metaTitle: "Sherman, TX Tornado History & Local Severe Weather Risks"
-metaDescription: "Explore Sherman, TX tornado history, understand local severe weather risks, and learn how storm shelters protect your family. Get a free estimate for a safe room today."
+metaDescription: "Explore Sherman, TX tornado history, understand local severe weather risks, and learn how storm shelters protect your family."
 primaryKeyword: "sherman tx tornado history"
 secondaryKeywords: "storm shelter installation, safe room cost, FEMA safe room texas, tornado shelter sherman"
 publishedDate: "2026-09-07"

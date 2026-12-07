@@ -56,7 +56,7 @@ Key aspects of ICC-500 include:
 *   **Testing Protocols:** Mandates for debris impact testing and pressure testing of shelter components, verifying their ability to withstand tornado forces.
 *   **Emergency Features:** Requirements for emergency exits, communication, and fire resistance.
 
-Both FEMA P-320 and ICC-500 serve as the backbone of safe storm shelter construction. When Texoma Storm Shelters installs a safe room, we ensure it meets or exceeds these critical standards. This commitment ensures your shelter is a genuine haven when severe weather threatens. You can learn more about these critical standards by reading our blog posts on [/blog/fema-p-320-storm-shelter-standards/](/blog/fema-p-320-storm-shelter-standards/) and [/blog/icc-500-safe-room-requirements/](/blog/icc-500-safe-room-requirements/).
+Both FEMA P-320 and ICC-500 serve as the backbone of safe storm shelter construction. When Texoma Storm Shelters installs a safe room, we ensure it meets or exceeds these critical standards. This commitment ensures your shelter is a genuine haven when severe weather threatens. You can learn more about these critical standards by reading our blog posts on [FEMA P-320 storm shelter standards](/blog/fema-p-320-storm-shelter-standards/) and [ICC 500 safe room requirements](/blog/icc-500-safe-room-requirements/).
 
 ## Navigating Permitting, Installation, and Inspection in Cooke County
 
@@ -70,7 +70,7 @@ Generally, obtaining a permit for a storm shelter ensures the installation compl
 2.  **Plan Review:** City officials review the plans to ensure they meet adopted building codes, which often refer to ICC-500 or FEMA P-320.
 3.  **Permit Issuance:** Once approved, the permit is issued, allowing construction to begin.
 
-A professional installer like Texoma Storm Shelters will assist you with understanding these local requirements and navigating the permitting process. We stay informed on specific city codes affecting our service area, including cities in Cooke County. For more general information on permits, see our guide on [/blog/storm-shelter-permits-texas/](/blog/storm-shelter-permits-texas/).
+A professional installer like Texoma Storm Shelters will assist you with understanding these local requirements and navigating the permitting process. We stay informed on specific city codes affecting our service area, including cities in Cooke County. For more general information on permits, see our guide on [storm shelter permits Texas](/blog/storm-shelter-permits-texas/).
 
 ### Professional Installation and Inspection
 

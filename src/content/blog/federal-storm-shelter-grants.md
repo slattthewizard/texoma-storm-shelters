@@ -2,7 +2,7 @@
 title: "Are There Federal Grants for Storm Shelters in Texas?"
 navTitle: "Are There Federal Grants for"
 metaTitle: "Federal Storm Shelter Grants in Texas: Your Guide"
-metaDescription: "Explore federal storm shelter grants in Texas. Learn about FEMA programs, eligibility, and how Texoma Storm Shelters can help you secure your home. Get a free estimate today."
+metaDescription: "Explore federal storm shelter grants in Texas. Learn about FEMA programs, eligibility, and how Texoma Storm Shelters can help you secure your home."
 primaryKeyword: "federal storm shelter grants"
 secondaryKeywords: "storm shelter installation, safe room cost, FEMA safe room texas, tornado shelter sherman"
 publishedDate: "2026-08-25"
@@ -118,7 +118,7 @@ These local programs typically require:
 *   **Compliance:** The shelter must meet FEMA P-320 and ICC 500 standards, and be installed by a licensed professional.
 *   **Documentation:** Proof of installation, receipts, and sometimes inspections are required.
 
-It is important to remember that these programs are not continuously open. They depend on the availability of federal funding, the occurrence of disasters (for HMGP), and the application cycles set by TDEM and local jurisdictions. Residents interested in such programs should actively monitor their local county and city emergency management websites, as well as the TDEM website, for announcements. You can also review our guide on `/blog/grayson-county-storm-shelter-rebate/` for specific local information.
+It is important to remember that these programs are not continuously open. They depend on the availability of federal funding, the occurrence of disasters (for HMGP), and the application cycles set by TDEM and local jurisdictions. Residents interested in such programs should actively monitor their local county and city emergency management websites, as well as the TDEM website, for announcements. You can also review our guide on `[Grayson County storm shelter rebate](/blog/grayson-county-storm-shelter-rebate/)` for specific local information.
 
 ## Types of Storm Shelters Eligible for Federal Grants
 
@@ -130,7 +130,7 @@ Above-ground safe rooms are increasingly popular, especially for homes without b
 
 *   **Key Features:** Constructed from heavy-gauge steel or reinforced concrete, anchored securely to the foundation, and equipped with a heavy-duty, outward-swinging door. They must meet ICC 500 standards.
 *   **Advantages:** Easy access, can often be used for other purposes (e.g., storage), and provide peace of mind during a storm.
-*   **Eligibility:** Highly eligible if built to ICC 500 standards. Learn more about our options at [/above-ground-safe-rooms/](/above-ground-safe-rooms/).
+*   **Eligibility:** Highly eligible if built to ICC 500 standards. Learn more about our options at [above ground safe rooms](/above-ground-safe-rooms/).
 
 ### Underground Storm Shelters
 
@@ -138,7 +138,7 @@ Underground shelters are a traditional and highly effective form of protection, 
 
 *   **Key Features:** Made from steel or concrete, designed to withstand crushing forces from above, and typically feature a durable, inward-swinging door for safety. They must meet FEMA P-320 standards.
 *   **Advantages:** Excellent protection from wind-borne debris, consistent temperature, and out of sight.
-*   **Eligibility:** Highly eligible if built to FEMA P-320 standards. Explore our selection at [/underground-storm-shelters/](/underground-storm-shelters/).
+*   **Eligibility:** Highly eligible if built to FEMA P-320 standards. Explore our selection at [underground storm shelters](/underground-storm-shelters/).
 
 ### Garage Floor Shelters
 
@@ -146,7 +146,7 @@ These are a specific type of underground shelter installed flush with the garage
 
 *   **Key Features:** Similar construction to other underground shelters, but with a flush-mount lid that allows vehicles to park over it when not in use. Must meet FEMA P-320.
 *   **Advantages:** Space-saving, convenient access from inside the home, and discreet.
-*   **Eligibility:** Eligible if they adhere to FEMA P-320 guidelines. Discover more at [/garage-floor-shelters/](/garage-floor-shelters/).
+*   **Eligibility:** Eligible if they adhere to FEMA P-320 guidelines. Discover more at [garage floor shelters](/garage-floor-shelters/).
 
 ### Commercial Storm Shelters
 
@@ -154,7 +154,7 @@ Federal grants also support the installation of larger, commercial-grade storm s
 
 *   **Key Features:** Often custom-engineered, larger capacity, and must meet ICC 500 standards for larger structures.
 *   **Advantages:** Provides safety for employees, students, or the general public during severe weather events.
-*   **Eligibility:** Often a primary target for BRIC and HMGP funds when applied for by local governments or school districts. Visit [/commercial-storm-shelters/](/commercial-storm-shelters/) for details.
+*   **Eligibility:** Often a primary target for BRIC and HMGP funds when applied for by local governments or school districts. Visit [commercial storm shelters](/commercial-storm-shelters/) for details.
 
 Here's a comparison of typical costs for different types of residential shelters before any grant or rebate:
 
@@ -164,7 +164,7 @@ Here's a comparison of typical costs for different types of residential shelters
 | Underground Storm Shelter | 4-12 people      | $4,500 - $10,000                               | FEMA P-320     |
 | Garage Floor Shelter      | 4-10 people      | $5,000 - $9,500                                | FEMA P-320     |
 
-*Note: These are estimated costs and can vary based on size, features, materials, and specific installation requirements. We provide free written estimates tailored to your needs.* For a comprehensive breakdown, see our `/blog/storm-shelter-cost-guide/`.
+*Note: These are estimated costs and can vary based on size, features, materials, and specific installation requirements. We provide free written estimates tailored to your needs.* For a comprehensive breakdown, see our `[storm shelter cost guide](/blog/storm-shelter-cost-guide/)`.
 
 ## The Long-Term Value and Safety of Investing in a Certified Storm Shelter
 
@@ -172,7 +172,7 @@ While the availability of federal storm shelter grants can certainly influence a
 
 North Texas is no stranger to severe weather. The threat of tornadoes is a constant concern for residents in Grayson, Fannin, and Cooke counties. Knowing you have a designated, tested, and certified shelter provides a level of security that no other mitigation measure can match. It means your family has a safe haven when minutes count, protecting them from deadly winds and flying debris.
 
-Beyond immediate safety, a high-quality storm shelter can also positively impact your home's value and even your insurance premiums. Many insurance companies offer discounts for homes equipped with certified safe rooms, recognizing the reduced risk of injury or structural damage. For more information on this, you might explore our article on `/blog/storm-shelter-roi/`.
+Beyond immediate safety, a high-quality storm shelter can also positively impact your home's value and even your insurance premiums. Many insurance companies offer discounts for homes equipped with certified safe rooms, recognizing the reduced risk of injury or structural damage. For more information on this, you might explore our article on `[storm shelter ROI](/blog/storm-shelter-roi/)`.
 
 Ultimately, the decision to install a storm shelter is about protecting what matters most. Whether or not you receive a grant, choosing a shelter that meets federal standards is paramount. These standards aren't just bureaucratic hurdles; they represent decades of engineering and meteorological research designed to ensure maximum survivability. Texoma Storm Shelters is dedicated to providing these high-standard installations, ensuring your shelter performs when it's needed most.
 

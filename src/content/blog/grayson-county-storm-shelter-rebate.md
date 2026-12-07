@@ -2,7 +2,7 @@
 title: "Navigating the Grayson County Safe Room Rebate Program: Get 50% Back"
 navTitle: "Navigating the Grayson County"
 metaTitle: "Grayson County Storm Shelter Rebate: Get 50% Back on Safe Rooms"
-metaDescription: "Grayson County residents can get 50% back on storm shelters. Learn how to navigate the safe room rebate program and protect your family. Contact Texoma Storm Shelters for a free estimate."
+metaDescription: "Grayson County's safe room rebate can cover 50% of a storm shelter, up to $3,000, with pre-approval. How the program works and how to apply."
 primaryKeyword: "grayson county storm shelter rebate"
 secondaryKeywords: "storm shelter installation, safe room cost, FEMA safe room texas, tornado shelter sherman"
 publishedDate: "2026-08-13"
@@ -125,11 +125,11 @@ Securing a rebate for your storm shelter is a fantastic achievement, but it is j
 
 ### Maintain Your Shelter
 
-Regular maintenance ensures your storm shelter remains in optimal condition for years to come. This includes checking door seals, hinges, and locking mechanisms, ensuring ventilation systems are clear, and inspecting for any signs of water intrusion or structural wear. A well-maintained shelter is a reliable shelter. For detailed tips, refer to our blog post on [/blog/storm-shelter-maintenance-tips/](/blog/storm-shelter-maintenance-tips/).
+Regular maintenance ensures your storm shelter remains in optimal condition for years to come. This includes checking door seals, hinges, and locking mechanisms, ensuring ventilation systems are clear, and inspecting for any signs of water intrusion or structural wear. A well-maintained shelter is a reliable shelter. For detailed tips, refer to our blog post on [storm shelter maintenance tips](/blog/storm-shelter-maintenance-tips/).
 
 ### Prepare an Emergency Kit
 
-Your safe room should always be stocked with an emergency kit containing essential supplies. Think about water, non-perishable food, a first-aid kit, flashlights, a weather radio, blankets, and any necessary medications. Having these items readily available means you can quickly take shelter without scrambling during an approaching storm. Learn more about what to include in your kit by visiting [/blog/emergency-kit-storm-shelter/](/blog/emergency-kit-storm-shelter/).
+Your safe room should always be stocked with an emergency kit containing essential supplies. Think about water, non-perishable food, a first-aid kit, flashlights, a weather radio, blankets, and any necessary medications. Having these items readily available means you can quickly take shelter without scrambling during an approaching storm. Learn more about what to include in your kit by visiting [emergency kit storm shelter](/blog/emergency-kit-storm-shelter/).
 
 ### Practice Your Plan
 

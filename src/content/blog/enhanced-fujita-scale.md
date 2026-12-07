@@ -2,7 +2,7 @@
 title: "The Enhanced Fujita Scale: EF0 to EF5, Explained for Homeowners"
 navTitle: "The Enhanced Fujita Scale: EF0"
 metaTitle: "Enhanced Fujita Scale Explained: EF0 to EF5 and Your Shelter"
-metaDescription: "The Enhanced Fujita scale explained: EF0 to EF5 wind ranges, typical damage, how surveys assign ratings, and what an EF rating means for a house versus a shelter."
+metaDescription: "The Enhanced Fujita scale explained: EF0 to EF5 wind ranges, typical damage, how surveys assign ratings, and what a rating means for a house."
 primaryKeyword: "enhanced fujita scale"
 secondaryKeywords: "EF scale tornado, EF5 wind speed, EF rating damage survey, tornado ratings explained, EF3 tornado damage"
 publishedDate: "2026-12-01"

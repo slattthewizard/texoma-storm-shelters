@@ -2,7 +2,7 @@
 title: "How Deep Is an Underground Storm Shelter?"
 navTitle: "How Deep Is an Underground"
 metaTitle: "How Deep Is an Underground Storm Shelter? What to Know"
-metaDescription: "How deep is an underground storm shelter? Depth comes from the manufacturer's engineering, not a rule of thumb. See what affects it and what to ask an installer."
+metaDescription: "How deep is an underground storm shelter? Depth comes from the manufacturer's engineering, not a rule of thumb."
 primaryKeyword: "how deep is an underground storm shelter"
 secondaryKeywords: "underground storm shelter depth, flat-top storm shelter, slope-front storm shelter, storm shelter water table, call 811 before digging"
 publishedDate: "2026-12-05"

@@ -2,7 +2,7 @@
 title: "Tornado Safety Tips for Pottsboro, TX: Are You Prepared?"
 navTitle: "Tornado Safety Tips for"
 metaTitle: "Tornado Safety Pottsboro TX: Are You Prepared for Storms?"
-metaDescription: "Ensure your family's safety with essential tornado safety tips for Pottsboro, TX. Learn about storm shelters, emergency plans, and how Texoma Storm Shelters can help. Get a free estimate today."
+metaDescription: "Tornado safety for Pottsboro, TX and the Lake Texoma shore: warning sources, where to shelter, emergency plans, and home storm shelter options."
 primaryKeyword: "tornado safety pottsboro tx"
 secondaryKeywords: "storm shelter installation, safe room cost, FEMA safe room texas, tornado shelter sherman"
 publishedDate: "2026-09-01"

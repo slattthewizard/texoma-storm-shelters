@@ -2,7 +2,7 @@
 title: "Can You Get a Tax Deduction for a Storm Shelter in Texas?"
 navTitle: "Can You Get a Tax Deduction"
 metaTitle: "Storm Shelter Tax Deduction Texas | Save on Safety"
-metaDescription: "Understand if a storm shelter tax deduction in Texas is possible. Learn about medical expense deductions, rebates, and financing options for your safe room. Get a free estimate today."
+metaDescription: "Understand if a storm shelter tax deduction in Texas is possible. Learn about medical expense deductions, rebates, and financing options for your safe room."
 primaryKeyword: "storm shelter tax deduction texas"
 secondaryKeywords: "storm shelter installation, safe room cost, FEMA safe room texas, tornado shelter sherman"
 publishedDate: "2026-09-24"
@@ -39,11 +39,11 @@ Before considering a tax deduction, it is essential to explore local and federal
 
 The most common source of storm shelter rebates comes from the FEMA Hazard Mitigation Grant Program (HMGP) or its related programs, often administered at the state or local level. In North Texas, counties like Grayson, Fannin, and Cooke may periodically offer funding for residential storm shelters. These programs typically cover a percentage of the installation cost, often up to 50% or more, with caps on the total amount.
 
-For example, Grayson County has historically participated in these programs. A homeowner in Sherman might apply for and receive a rebate of up to $3,000 for installing a FEMA-compliant storm shelter. This direct financial aid makes shelters more accessible. You can learn more about these opportunities by visiting our blog post on [/blog/grayson-county-storm-shelter-rebate/](/blog/grayson-county-storm-shelter-rebate/).
+For example, Grayson County has historically participated in these programs. A homeowner in Sherman might apply for and receive a rebate of up to $3,000 for installing a FEMA-compliant storm shelter. This direct financial aid makes shelters more accessible. You can learn more about these opportunities by visiting our blog post on [Grayson County storm shelter rebate](/blog/grayson-county-storm-shelter-rebate/).
 
 It is important to understand how rebates interact with potential tax deductions. If you receive a rebate, your net cost for the storm shelter is reduced. Any subsequent calculation for a medical expense deduction would be based on this lower, net cost. For instance, if a $10,000 shelter receives a $3,000 rebate, your out-of-pocket cost is $7,000. If it qualifies for a medical deduction, the deduction calculation would start from that $7,000 figure.
 
-Texoma Storm Shelters can guide you through the process of selecting a shelter that meets FEMA standards, which is often a requirement for these rebate programs. We provide free written estimates that clearly outline the costs, helping you plan your investment. For more information on overall costs, please visit our [/storm-shelter-cost/](/storm-shelter-cost/) guide.
+Texoma Storm Shelters can guide you through the process of selecting a shelter that meets FEMA standards, which is often a requirement for these rebate programs. We provide free written estimates that clearly outline the costs, helping you plan your investment. For more information on overall costs, please visit our [storm shelter cost](/storm-shelter-cost/) guide.
 
 ## Real-World Scenarios: Storm Shelter Tax Deductions in Texoma
 
@@ -51,7 +51,7 @@ Let us look at a few hypothetical but realistic examples from our service area t
 
 ### Case 1: Sherman Family with Severe Anxiety
 
-Texoma Storm Shelters installed a FEMA P-320 compliant /above-ground-safe-rooms/ in their garage for $4,500. An independent appraiser determined that this specific improvement added only $500 to the home's market value, given the existing garage structure.
+Texoma Storm Shelters installed a FEMA P-320 compliant [above ground safe rooms](/above-ground-safe-rooms/) in their garage for $4,500. An independent appraiser determined that this specific improvement added only $500 to the home's market value, given the existing garage structure.
 
 In this scenario, the Millers have a strong case for a medical expense deduction. They have a physician's letter, the shelter directly addresses a diagnosed medical condition, and they can calculate the deductible amount. The potential deductible amount would be $4,500 (cost) minus $500 (increase in home value), equaling $4,000. This $4,000 would then be added to their other qualifying medical expenses for the year, subject to the 7.5% AGI threshold.
 
@@ -59,13 +59,13 @@ If you are considering an above-ground safe room for medical reasons, contact us
 
 ### Case 2: Denison Couple with Respiratory Issues
 
-They chose to install a custom /underground-storm-shelters/ in their backyard, costing $6,200. Due to the nature of the installation and existing landscaping, the appraiser noted a minimal increase of $200 to their property value.
+They chose to install a custom [underground storm shelters](/underground-storm-shelters/) in their backyard, costing $6,200. Due to the nature of the installation and existing landscaping, the appraiser noted a minimal increase of $200 to their property value.
 
 With the pulmonologist's recommendation and the direct link to Mr. Johnson's respiratory health, the Johnsons could potentially deduct $6,200 (cost) minus $200 (increase in home value), resulting in $6,000. This amount would contribute to their total medical expenses for the year, subject to the AGI threshold. This type of shelter provides excellent protection from external elements.
 
 ### Case 3: Pottsboro Homeowner and a Rebate
 
-Ms. Rodriguez in Pottsboro decided to install a /garage-floor-shelters/ after a close call with a tornado last spring. Her shelter cost $7,000. She successfully applied for and received a $3,000 rebate from a local grant program, reducing her out-of-pocket expense to $4,000. Ms. Rodriguez does not have a specific medical condition requiring the shelter; her motivation is general safety and preparedness.
+Ms. Rodriguez in Pottsboro decided to install a [garage floor shelter](/garage-floor-shelters/) after a close call with a tornado last spring. Her shelter cost $7,000. She successfully applied for and received a $3,000 rebate from a local grant program, reducing her out-of-pocket expense to $4,000. Ms. Rodriguez does not have a specific medical condition requiring the shelter; her motivation is general safety and preparedness.
 
 In this instance, Ms. Rodriguez would not qualify for a medical expense tax deduction. Even though she invested significantly in safety, without a physician's recommendation and a primary medical purpose, the IRS does not allow the deduction. The rebate she received directly reduced her cost, which is a fantastic benefit, but it does not open the door to a tax deduction in this particular scenario. This example clarifies that rebates are a separate financial benefit from tax deductions, and one does not automatically lead to the other unless specific medical criteria are met for the deduction.
 

@@ -2,7 +2,7 @@
 title: "What to Pack in Your Storm Shelter Emergency Kit"
 navTitle: "What to Pack in Your Storm"
 metaTitle: "Storm Shelter Emergency Kit Contents: Your North Texas Guide"
-metaDescription: "Prepare your storm shelter emergency kit with this comprehensive guide for Texoma residents. Learn essential contents, FEMA standards, and local tips. Call (903) 884-7210 for a free estimate."
+metaDescription: "Prepare your storm shelter emergency kit with this comprehensive guide for Texoma residents. Learn essential contents, FEMA standards, and local tips."
 primaryKeyword: "storm shelter emergency kit contents"
 secondaryKeywords: "storm shelter installation, safe room cost, FEMA safe room texas, tornado shelter sherman"
 publishedDate: "2026-08-23"
@@ -17,7 +17,7 @@ faq:
   - question: "Should I include cash in my storm shelter emergency kit?"
     answer: "Yes, including a supply of small denomination cash is highly recommended. During widespread power outages, credit card machines and ATMs may not be functional. Having cash on hand can be essential for purchasing necessities like gas, food, or water from vendors who may only accept cash in a crisis situation."
   - question: "Can Texoma Storm Shelters help me understand local rebate programs for my shelter installation?"
-    answer: "Absolutely. Texoma Storm Shelters provides transparent guidance on potential rebate programs, such as the Grayson County storm shelter rebate. We can help you understand the eligibility requirements and application process to potentially reduce the cost of your certified storm shelter installation. Visit our /blog/grayson-county-storm-shelter-rebate/ for more information or contact us directly."
+    answer: "Absolutely. Texoma Storm Shelters provides transparent guidance on potential rebate programs, such as the Grayson County storm shelter rebate. We can help you understand the eligibility requirements and application process to potentially reduce the cost of your certified storm shelter installation. Visit our grayson county storm shelter rebate page for more information or contact us directly."
 ---
 When a tornado warning blares across North Texas, you have minutes, not hours, to seek safety. Having a robust **storm shelter emergency kit contents** ready is not just a recommendation; it's a critical component of your family's survival plan. While your Texoma Storm Shelter provides certified protection, the moments immediately following a severe weather event can be disorienting and challenging. Power might be out, roads might be impassable, and communication lines could be down. A well-stocked kit ensures you have the essentials to sustain your family comfortably and safely until emergency services can reach you, or until conditions improve enough for you to emerge.
 
@@ -102,9 +102,9 @@ Don't forget your furry family members.
 The effectiveness of your emergency kit hinges not just on its contents, but also on how it's assembled and stored. FEMA P-320 guidelines for safe rooms emphasize accessibility and readiness, principles that apply directly to your emergency kit.
 
 *   **Container Choice:** Use sturdy, waterproof containers, such as plastic bins with tight-fitting lids or durable duffel bags. Label them clearly with their contents (e.g., "Food," "Water," "First Aid") for quick identification.
-*   **Accessibility:** Store your kit inside your storm shelter or in a designated, easily accessible location just outside the shelter entrance. The goal is to grab it quickly as you enter the shelter. For instance, a family in Sherman with a new /garage-floor-shelters/ unit might store their kit in a labeled bin right next to the shelter lid, ensuring it’s the first thing they grab.
+*   **Accessibility:** Store your kit inside your storm shelter or in a designated, easily accessible location just outside the shelter entrance. The goal is to grab it quickly as you enter the shelter. For instance, a family in Sherman with a new [garage floor shelters](/garage-floor-shelters/) unit might store their kit in a labeled bin right next to the shelter lid, ensuring it’s the first thing they grab.
 *   **Weight and Portability:** While comprehensive, ensure the kit is manageable enough for one person to carry, or distribute items among multiple bags.
-*   **Rotation Schedule:** Set a reminder (e.g., twice a year, during daylight saving time changes) to check expiration dates on food, water, and medications. Replace batteries in flashlights and radios. This ensures your kit is always fresh and functional. You can find more tips on keeping your shelter ready in our article on /blog/storm-shelter-maintenance-tips/.
+*   **Rotation Schedule:** Set a reminder (e.g., twice a year, during daylight saving time changes) to check expiration dates on food, water, and medications. Replace batteries in flashlights and radios. This ensures your kit is always fresh and functional. You can find more tips on keeping your shelter ready in our article on [storm shelter maintenance tips](/blog/storm-shelter-maintenance-tips/).
 
 ## Cost-Effective Planning for Your Storm Shelter Emergency Kit
 
@@ -142,7 +142,7 @@ An emergency kit is only as good as its contents' readiness. Regular maintenance
 *   **Battery Check:** Test flashlights and radios. Replace all batteries annually, even if they seem to be working. Batteries can lose power over time, even when not in use.
 *   **Personal Needs Update:** As family needs change (e.g., new baby, medical diagnoses, growth of children), update your kit accordingly. Ensure clothing sizes for children are appropriate, and medical supplies are current.
 *   **Seasonal Adjustments:** While Texoma experiences all four seasons, consider adding specific items depending on the time of year. For instance, extra blankets in winter or additional water in summer.
-*   **Practice Drills:** Periodically, practice getting into your storm shelter with your kit. This helps identify any logistical challenges and familiarizes everyone with the process. Knowing how long it takes and what to expect reduces panic during an actual emergency. For more on preparing for severe weather, see our /blog/storm-shelter-prep/ article.
+*   **Practice Drills:** Periodically, practice getting into your storm shelter with your kit. This helps identify any logistical challenges and familiarizes everyone with the process. Knowing how long it takes and what to expect reduces panic during an actual emergency. For more on preparing for severe weather, see our [storm shelter prep](/blog/storm-shelter-prep/) article.
 
 ## Frequently Asked Questions
 
@@ -160,4 +160,4 @@ Yes, including a supply of small denomination cash is highly recommended. During
 
 ### ### Can Texoma Storm Shelters help me understand local rebate programs for my shelter installation?
 
-Absolutely. Texoma Storm Shelters provides transparent guidance on potential rebate programs, such as the Grayson County storm shelter rebate. We can help you understand the eligibility requirements and application process to potentially reduce the cost of your certified storm shelter installation. Visit our /blog/grayson-county-storm-shelter-rebate/ for more information or contact us directly.
+Absolutely. Texoma Storm Shelters provides transparent guidance on potential rebate programs, such as the Grayson County storm shelter rebate. We can help you understand the eligibility requirements and application process to potentially reduce the cost of your certified storm shelter installation. Visit our [Grayson County storm shelter rebate](/blog/grayson-county-storm-shelter-rebate/) for more information or contact us directly.

@@ -2,7 +2,7 @@
 title: "Fannin County Storm Shelter Guidelines and Best Practices"
 navTitle: "Fannin County Storm Shelter"
 metaTitle: "Fannin County Storm Shelter Guidelines & Best Practices"
-metaDescription: "Protect your Fannin County home with essential storm shelter guidelines. Learn about FEMA standards, installation, costs, and local rebates. Get your free estimate today."
+metaDescription: "Protect your Fannin County home with essential storm shelter guidelines. Learn about FEMA standards, installation, costs, and local rebates."
 primaryKeyword: "fannin county storm shelter guidelines"
 secondaryKeywords: "storm shelter installation, safe room cost, FEMA safe room texas, tornado shelter sherman"
 publishedDate: "2026-08-24"
