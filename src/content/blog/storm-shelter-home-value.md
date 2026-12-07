@@ -90,7 +90,7 @@ The authoritative safety standards of FEMA P-320 and ICC-500 ensure that your in
 
 Don't wait for the next storm season to consider your family's safety. Contact us today for a free written estimate and learn how a certified storm shelter can benefit your home. Call us at (903) 884-7210.
 
-For more information on different types of shelters, explore our service pages: [/above-ground-safe-rooms/] and [/underground-storm-shelters/]. You can also read about preparing for severe weather on our blog: [/blog/storm-shelter-prep/].
+For more information on different types of shelters, explore our service pages: [/above-ground-safe-rooms/](/above-ground-safe-rooms/) and [/underground-storm-shelters/](/underground-storm-shelters/). You can also read about preparing for severe weather on our blog: [/blog/storm-shelter-prep/](/blog/storm-shelter-prep/).
 
 ## Frequently Asked Questions
 

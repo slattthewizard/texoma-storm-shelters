@@ -39,11 +39,11 @@ Before considering a tax deduction, it is essential to explore local and federal
 
 The most common source of storm shelter rebates comes from the FEMA Hazard Mitigation Grant Program (HMGP) or its related programs, often administered at the state or local level. In North Texas, counties like Grayson, Fannin, and Cooke may periodically offer funding for residential storm shelters. These programs typically cover a percentage of the installation cost, often up to 50% or more, with caps on the total amount.
 
-For example, Grayson County has historically participated in these programs. A homeowner in Sherman might apply for and receive a rebate of up to $3,000 for installing a FEMA-compliant storm shelter. This direct financial aid makes shelters more accessible. You can learn more about these opportunities by visiting our blog post on [/blog/grayson-county-storm-shelter-rebate/].
+For example, Grayson County has historically participated in these programs. A homeowner in Sherman might apply for and receive a rebate of up to $3,000 for installing a FEMA-compliant storm shelter. This direct financial aid makes shelters more accessible. You can learn more about these opportunities by visiting our blog post on [/blog/grayson-county-storm-shelter-rebate/](/blog/grayson-county-storm-shelter-rebate/).
 
 It is important to understand how rebates interact with potential tax deductions. If you receive a rebate, your net cost for the storm shelter is reduced. Any subsequent calculation for a medical expense deduction would be based on this lower, net cost. For instance, if a $10,000 shelter receives a $3,000 rebate, your out-of-pocket cost is $7,000. If it qualifies for a medical deduction, the deduction calculation would start from that $7,000 figure.
 
-Texoma Storm Shelters can guide you through the process of selecting a shelter that meets FEMA standards, which is often a requirement for these rebate programs. We provide free written estimates that clearly outline the costs, helping you plan your investment. For more information on overall costs, please visit our [/storm-shelter-cost/] guide.
+Texoma Storm Shelters can guide you through the process of selecting a shelter that meets FEMA standards, which is often a requirement for these rebate programs. We provide free written estimates that clearly outline the costs, helping you plan your investment. For more information on overall costs, please visit our [/storm-shelter-cost/](/storm-shelter-cost/) guide.
 
 ## Real-World Scenarios: Storm Shelter Tax Deductions in Texoma
 

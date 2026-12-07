@@ -6,6 +6,7 @@ export interface Props {
   ogTitle?: string;
   ogDescription?: string;
   ogImage?: string;
+  noindex?: boolean;
 }
 
 const {
@@ -15,6 +16,7 @@ const {
   ogTitle,
   ogDescription,
   ogImage = 'https://texomatornadoshelters.com/images/og-image.webp',
+  noindex = false,
 } = Astro.props;
 ---
 
@@ -31,6 +33,7 @@ const {
   <meta name="google-site-verification" content="sR44dr-l-h1O2l01hwh_alJN1__8Xjz2Zl79Kf8kTjc" />
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
+  {noindex && <meta name="robots" content="noindex, follow" />}
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />

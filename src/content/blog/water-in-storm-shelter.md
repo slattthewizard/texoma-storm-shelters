@@ -103,7 +103,7 @@ Regular maintenance is key to preventing water issues and ensuring your storm sh
 *   **Cleaning:**
     *   Keep the interior clean and free of clutter. This makes it easier to spot any signs of moisture and prevents mold or mildew from taking hold.
 *   **Emergency Kit Check:**
-    *   While not directly related to water intrusion, regularly check your emergency kit for any signs of moisture damage. Replace water-damaged items immediately. Ensure all food and water supplies are stored in watertight containers. You can find more tips on this in our blog post on [/blog/emergency-kit-storm-shelter/].
+    *   While not directly related to water intrusion, regularly check your emergency kit for any signs of moisture damage. Replace water-damaged items immediately. Ensure all food and water supplies are stored in watertight containers. You can find more tips on this in our blog post on [/blog/emergency-kit-storm-shelter/](/blog/emergency-kit-storm-shelter/).
 *   **Professional Check-Up:** Consider a professional inspection every few years, especially if your shelter is older or if you've experienced any minor issues. A professional can identify potential problems before they become severe.
 
 By incorporating these maintenance tasks into your routine, you'll significantly reduce the risk of **water in storm shelter** situations and extend the lifespan of your critical safety investment.
@@ -116,8 +116,8 @@ The best defense against water intrusion often starts with the quality of the st
 
 *   **FEMA P-320 and ICC-500 Compliance:** These standards are not just about wind resistance; they also dictate structural integrity and installation practices that contribute to water resistance. A shelter built and installed to these specifications is inherently designed to be more durable against environmental factors, including water.
 *   **Material Quality:**
-    *   **Steel Shelters:** High-grade steel, properly welded and coated with rust-resistant paint or galvanization, offers excellent water resistance. Seams are critical; ensure they are fully welded and sealed. Our [/above-ground-safe-rooms/] are built with robust steel.
-    *   **Concrete Shelters:** Precast concrete shelters, especially those with high-density concrete and proper curing, are very resistant to water penetration. The quality of the pour and the sealing of any joints are vital. For [/underground-storm-shelters/], concrete is a popular, durable choice.
+    *   **Steel Shelters:** High-grade steel, properly welded and coated with rust-resistant paint or galvanization, offers excellent water resistance. Seams are critical; ensure they are fully welded and sealed. Our [/above-ground-safe-rooms/](/above-ground-safe-rooms/) are built with robust steel.
+    *   **Concrete Shelters:** Precast concrete shelters, especially those with high-density concrete and proper curing, are very resistant to water penetration. The quality of the pour and the sealing of any joints are vital. For [/underground-storm-shelters/](/underground-storm-shelters/), concrete is a popular, durable choice.
 *   **Design Features:**
     *   **Elevated Entrances:** Shelters designed with an elevated threshold or "neck" for underground models help prevent surface water from flowing in.
     *   **Watertight Doors/Hatches:** Look for heavy-duty doors or hatches with robust, continuous rubber or neoprene seals and strong locking mechanisms that compress the seal effectively.
