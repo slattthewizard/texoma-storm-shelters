@@ -49,18 +49,6 @@ Designing an **EF5 tornado shelter** requires a deep understanding of structural
 
 Texoma Storm Shelters meticulously designs and installs each component to these exacting standards. If you're considering a shelter, contact us at (903) 884-7210 for a free written estimate. We're ready to discuss your options and demonstrate our commitment to your safety.
 
-## Real-World Protection: EF5 Tornado Shelter Examples in North Texas
-
-Across Grayson, Fannin, and Cooke counties, families and businesses are investing in proven protection. Here are a few examples of how Texoma Storm Shelters delivers peace of mind:
-
-*   **Sherman, TX: Underground Shelter for a Family Home:** After experiencing a close call with a powerful storm cell that passed near their neighborhood, a family in Sherman decided to install an underground storm shelter. They chose a 6'x8' steel underground unit, which cost them approximately $6,200, including excavation and installation. This unit, designed to meet FEMA P-320 guidelines, provides secure refuge for up to 10 people. They appreciate the discreet nature of the shelter, which is installed in their backyard and accessed via a sturdy, gas-shock-assisted door. This type of shelter is a popular choice for homeowners looking for unobtrusive, yet highly secure, protection. Learn more about our [underground storm shelters](/underground-storm-shelters/).
-
-*   **Denison, TX: Above-Ground Safe Room with Rebate Savings:** A couple in Denison opted for an above-ground safe room installed in their garage. This 4'x6' steel safe room, bolted directly to their existing concrete slab, cost them around $8,500. They were able to take advantage of a local rebate program, which provided a $3,000 rebate, effectively reducing their out-of-pocket expense to $5,500. This unit provides immediate access during a storm and is rated for EF5 protection, including ballistic-grade steel and a multi-point locking door. The convenience and strong security features made this an ideal choice for their property. Explore our [above-ground safe rooms](/above-ground-safe-rooms/).
-
-*   **Van Alstyne, TX: Garage Floor Shelter for Accessibility:** In Van Alstyne, a retired couple sought a shelter that was both highly secure and easily accessible. They chose a garage floor shelter, installed flush with their garage floor. This 4'x6' unit cost approximately $5,800. Its design allows them to simply lift a heavy steel lid and descend a short set of stairs, making it easy to enter quickly during a warning. This shelter provides protection from strong winds and flying debris, offering peace of mind during the intense spring storm season common in this part of North Texas. See options for [garage floor shelters](/garage-floor-shelters/).
-
-These examples highlight our commitment to providing tailored, compliant solutions for North Texas residents. We understand the specific needs and concerns of our communities and offer free written estimates for all our services.
-
 ## Choosing Your EF5 Tornado Shelter: Above-Ground vs. Underground
 
 When deciding on an **EF5 tornado shelter**, one of the most common questions is whether to choose an above-ground safe room or an underground storm shelter. Both options, when properly built to FEMA and ICC 500 standards, offer excellent protection against extreme winds. However, they each have distinct advantages and considerations.
@@ -90,13 +78,13 @@ The best choice for your property often depends on your family's specific needs,
 
 ## Ensuring Compliance and Installation for Your Tornado Safe Room
 
-The strength of an **EF5 tornado shelter** isn't just in its design; it's equally in its installation. Even the highest-quality materials won't protect you if the shelter isn't anchored correctly or if shortcuts are taken during construction. That's why choosing a licensed and insured installer like Texoma Storm Shelters is non-negotiable.
+The strength of an **EF5 tornado shelter** isn't just in its design; it's equally in its installation. Even the highest-quality materials won't protect you if the shelter isn't anchored correctly or if shortcuts are taken during construction.
 
-We are licensed and insured to perform installations across North Texas, including Grayson, Fannin, and Cooke counties. Our team understands the local soil conditions, permitting requirements, and building codes that ensure a safe and compliant installation. We always provide free written estimates, so you know the full cost upfront without hidden fees. We also offer guidance on potential rebates or financing options that might be available.
+ Our team understands the local soil conditions, permitting requirements, and building codes that ensure a safe and compliant installation. We always provide free written estimates, so you know the full cost upfront without hidden fees. We also offer guidance on potential rebates or financing options that might be available.
 
 Beyond installation, proper maintenance and occasional inspections ensure your shelter remains ready. Check the door hinges and locking mechanisms annually. Ensure ventilation openings are clear. If you have an underground shelter, verify that drainage systems are working and that no water is pooling. A well-maintained shelter will serve your family for decades. For more tips, check out our blog on [storm shelter maintenance tips](/blog/storm-shelter-maintenance-tips/).
 
-When severe weather threatens, having a certified, dependable storm shelter is a powerful reassurance. Don't wait for a direct hit to consider your family's safety. Texoma Storm Shelters provides an emergency line for severe weather and storm shelter installation. Call us at (903) 884-7210 or email info@texomatornadoshelters.com to discuss your storm shelter needs.
+When severe weather threatens, having a certified, dependable storm shelter is a powerful reassurance. Don't wait for a direct hit to consider your family's safety. Call us at (903) 884-7210 to discuss your storm shelter needs.
 
 ## Frequently Asked Questions
 

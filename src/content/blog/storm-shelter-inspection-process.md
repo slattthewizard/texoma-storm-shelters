@@ -17,11 +17,11 @@ faq:
   - question: "Can a storm shelter inspection help with insurance?"
     answer: "Yes, a professional storm shelter inspection and certification can sometimes assist with insurance claims or even qualify you for discounts. Some insurance providers offer reduced premiums for homes with certified storm shelters or safe rooms, as they mitigate risk. Having a documented inspection report can also be vital if you need to file a claim related to shelter damage after a storm."
   - question: "What happens if issues are found during an inspection?"
-    answer: "If our inspection identifies any issues with your storm shelter, our certified technicians will provide a detailed report outlining the findings. This report will include clear recommendations for necessary repairs, maintenance, or upgrades to bring your shelter back to optimal safety standards. We will also provide a transparent, free written estimate for any recommended work, ensuring you understand the steps needed to secure your shelter."
+    answer: "This report will include clear recommendations for necessary repairs, maintenance, or upgrades to bring your shelter back to optimal safety standards. We will also provide a transparent, free written estimate for any recommended work, ensuring you understand the steps needed to secure your shelter."
 ---
 Every year, North Texas faces the threat of powerful tornadoes and severe storms, making reliable storm shelters a necessity, not a luxury. Just like any critical safety system in your home or business, a storm shelter requires periodic checks to ensure it remains fully functional and ready to protect. Understanding the **storm shelter inspection** process is vital for maintaining your peace of mind and, more importantly, your family's safety.
 
-A proper inspection confirms your shelter meets the rigorous standards set by FEMA P-320 and ICC-500, ensuring it can withstand extreme wind loads and debris impacts. Neglecting these checks could leave you vulnerable when severe weather strikes Grayson, Fannin, or Cooke counties. Texoma Storm Shelters offers thorough, professional inspections to give you confidence in your shelter's readiness. If you have questions about your shelter's integrity or need to schedule an inspection, contact us today for a free written estimate at (903) 884-7210 or email info@texomatornadoshelters.com.
+A proper inspection confirms your shelter meets the rigorous standards set by FEMA P-320 and ICC-500, ensuring it can withstand extreme wind loads and debris impacts. Neglecting these checks could leave you vulnerable when severe weather strikes Grayson, Fannin, or Cooke counties. Texoma Storm Shelters offers thorough, professional inspections to give you confidence in your shelter's readiness. If you have questions about your shelter's integrity or need to schedule an inspection, contact us today for a free written estimate at (903) 884-7210.
 
 ## Why a Storm Shelter Inspection is Critical for North Texas Homes
 
@@ -81,22 +81,6 @@ While not structural, the interior features contribute to your safety and comfor
 
 Our inspections rigorously cross-reference your shelter's design and installation against the guidelines outlined in FEMA P-320 (Taking Shelter from the Storm: Building a Safe Room for Your Home or Small Business) and ICC-500 (Standard for the Design and Construction of Storm Shelters). These documents provide the definitive standards for impact resistance, structural integrity, ventilation, and anchoring for life-safety structures. Our expertise ensures your shelter meets or exceeds these critical benchmarks. You can learn more about these guidelines on our dedicated pages for [FEMA P-320 storm shelter standards](/blog/fema-p-320-storm-shelter-standards/) and [ICC-500 safe room requirements](/blog/icc-500-safe-room-requirements/).
 
-## Local Case Studies: Ensuring Shelter Readiness in Texoma
-
-Texoma Storm Shelters is deeply rooted in the North Texas community. We understand the specific weather patterns and local needs of areas like Sherman, Denison, and Van Alstyne. Here are a few examples of how our storm shelter inspection services have helped local residents and businesses.
-
-### Case Example 1: New Underground Shelter in Sherman
-
-After a significant tornado warning for Grayson County, a family building a new home near FM 1417 in Sherman decided to install an underground storm shelter. We performed a comprehensive post-installation inspection to confirm their new unit was correctly anchored and sealed. The total cost for the installation, including the thorough inspection, was approximately $4,500. Our detailed report confirmed the shelter met all FEMA P-320 standards, providing the family immense peace of mind that their investment in safety was sound and ready for future severe weather events.
-
-### Case Example 2: Annual Check for an Above-Ground Safe Room in Denison
-
-A homeowner in Denison, close to Lake Texoma, had an above-ground safe room installed in their garage five years ago. They proactively scheduled an annual storm shelter inspection with us. During the inspection, our team identified minor wear on the door's weather stripping, which could have eventually led to water intrusion. The repair was straightforward, costing only $200, and prevented a potentially more significant issue down the line. This small maintenance investment ensured their safe room remained watertight and secure, ready to protect them during Denison's active storm season.
-
-### Case Example 3: Commercial Shelter Inspection for Rebate in Van Alstyne
-
-A small business owner in Van Alstyne was retrofitting their facility with a commercial storm shelter to protect employees. To qualify for a local rebate program, a certified inspection confirming ICC-500 compliance was required. Our team conducted the necessary inspection, verifying the structural design, anchoring, and emergency egress features. Our detailed report helped the business successfully secure a $3,000 rebate, offsetting a significant portion of their safe room installation cost, while ensuring their employees had a certified haven during severe weather. This also highlights the importance of proper documentation for [federal storm shelter grants](/blog/federal-storm-shelter-grants/) or local rebates.
-
 ## Preparing for Your Storm Shelter Inspection
 
 To make your storm shelter inspection as efficient and effective as possible, a little preparation goes a long way.
@@ -125,11 +109,11 @@ Investing in a regular storm shelter inspection is an investment in the longevit
 
 ## Texoma Storm Shelters: Your Partner in Safety
 
-When it comes to the safety of your family or employees in North Texas, you need a partner you can trust. Texoma Storm Shelters is dedicated to providing superior storm shelter installation and inspection services throughout Sherman, Texoma, and the surrounding counties. We are licensed and insured, bringing authoritative life-safety expertise to every project. Our straightforward North Texas tone means you get practical, reassuring guidance without unnecessary jargon.
+When it comes to the safety of your family or employees in North Texas, you need a partner you can trust. Texoma Storm Shelters is dedicated to providing superior storm shelter installation and inspection services throughout Sherman, Texoma, and the surrounding counties. Our straightforward North Texas tone means you get practical, reassuring guidance without unnecessary jargon.
 
 We adhere strictly to FEMA P-320 and ICC-500 standards, ensuring every shelter we install or inspect meets the highest benchmarks for protection. Whether you need a new [underground storm shelter](/underground-storm-shelters/) in Pottsboro, an [above-ground safe room](/above-ground-safe-rooms/) in Whitesboro, or a routine inspection in Sherman, our team is equipped to deliver exceptional service. We offer transparent pricing and can even guide you through local rebate opportunities.
 
-Don't wait for the next severe weather threat to question your shelter's readiness. Proactive maintenance and professional inspections are key to ensuring your shelter is a true haven. We also offer an emergency line for severe weather and storm shelter installation needs. For dependable service and a free written estimate, call us at (903) 884-7210 or email info@texomatornadoshelters.com. We are committed to keeping the Texoma community safe. If you live in the hub city, learn more about [storm shelters in Sherman TX](/storm-shelters-sherman-tx/).
+Don't wait for the next severe weather threat to question your shelter's readiness. Proactive maintenance and professional inspections are key to ensuring your shelter is a true haven. For dependable service and a free written estimate, call us at (903) 884-7210. We are committed to keeping the Texoma community safe. If you live in the hub city, learn more about [storm shelters in Sherman TX](/storm-shelters-sherman-tx/).
 
 ## Frequently Asked Questions
 
@@ -143,4 +127,4 @@ A "FEMA compliant" storm shelter, more accurately termed a FEMA-guideline compli
 Yes, a professional storm shelter inspection and certification can sometimes assist with insurance claims or even qualify you for discounts. Some insurance providers offer reduced premiums for homes with certified storm shelters or safe rooms, as they mitigate risk. Having a documented inspection report can also be vital if you need to file a claim related to shelter damage after a storm.
 
 ### What happens if issues are found during an inspection?
-If our inspection identifies any issues with your storm shelter, our certified technicians will provide a detailed report outlining the findings. This report will include clear recommendations for necessary repairs, maintenance, or upgrades to bring your shelter back to optimal safety standards. We will also provide a transparent, free written estimate for any recommended work, ensuring you understand the steps needed to secure your shelter.
+ This report will include clear recommendations for necessary repairs, maintenance, or upgrades to bring your shelter back to optimal safety standards. We will also provide a transparent, free written estimate for any recommended work, ensuring you understand the steps needed to secure your shelter.

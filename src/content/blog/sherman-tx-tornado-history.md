@@ -67,16 +67,6 @@ Texoma Storm Shelters provides a range of options, each designed to meet stringe
 
 Choosing the right storm shelter involves considering factors like family size, available space, budget, and accessibility needs. Our team provides free written estimates and expert guidance to help you make an informed decision, ensuring your shelter provides maximum protection. We prioritize adherence to FEMA P-320 and ICC-500 standards, which are the benchmarks for tornado and hurricane safe room design. For a detailed breakdown of costs, visit our [storm shelter cost guide](/blog/storm-shelter-cost-guide/).
 
-### Local Case Examples: Investing in Safety
-
-Real-world scenarios highlight the value of a storm shelter in North Texas. Consider these practical examples:
-
-*   **Sherman Family's Garage Shelter:** After experiencing a close call during a severe thunderstorm warning in 2023, a family of four in Sherman decided to install a garage floor shelter. They chose a steel unit, measuring 4x6 feet, which cost approximately **$4,500** installed. This discreet option allowed them to maintain garage space while having immediate access to safety. They appreciated the quick installation and the peace of mind it brought, especially during late-night storm alerts.
-*   **Denison Homeowner's Above-Ground Safe Room:** A homeowner in Denison, concerned about the increasing frequency of severe weather, opted for an above-ground safe room in their laundry room. The 6x8 foot unit, designed for six people, provided easy accessibility and cost around **$6,200**. This choice was crucial because the homeowner had limited mobility and needed a shelter that was easy to enter and exit quickly without navigating stairs. They also researched the [Grayson County storm shelter rebate program](/blog/grayson-county-storm-shelter-rebate/), which helped offset a portion of the cost.
-*   **Van Alstyne New Construction with Underground Shelter:** A couple building a new home in Van Alstyne proactively integrated an outdoor underground storm shelter into their construction plans. The larger, pre-cast concrete shelter, costing around **$7,800**, was installed during the initial grading phase. They were able to take advantage of a local rebate program, securing a **$3,000 rebate** which significantly reduced their out-of-pocket expense. This foresight ensured their new home had robust protection from day one, reflecting a smart long-term investment in safety.
-
-These examples demonstrate that investing in a storm shelter is a practical and reassuring step for residents across Sherman, Denison, Van Alstyne, and the wider Texoma region. It is an investment in safety that pays dividends in peace of mind and protection during severe weather events.
-
 ## Cost Factors for Storm Shelters in Texoma
 
 The cost of a storm shelter in Sherman, TX, and the surrounding areas can vary significantly based on several factors. Understanding these elements helps you budget effectively and choose the best option for your needs.
@@ -118,7 +108,7 @@ Beyond installing a storm shelter, comprehensive preparedness is essential for e
 4.  **Know Your Shelter's Location:** If you do not have a personal storm shelter, identify the nearest public storm shelter or a sturdy, interior room in your home that offers the most protection. However, remember that community shelters may not be accessible immediately or during the most intense part of a storm.
 5.  **Maintain Your Shelter:** Regularly inspect your storm shelter for any signs of wear, ensure the door opens and closes properly, and check that ventilation systems are clear. Keep it clean and free of clutter. For maintenance tips, read our article on [storm shelter maintenance tips](/blog/storm-shelter-maintenance-tips/).
 
-By combining a robust storm shelter with a comprehensive preparedness plan, residents of Sherman, TX, and the Texoma area can significantly enhance their safety and resilience against the unpredictable nature of tornadoes. Don't wait for the next severe weather event to consider your options. Texoma Storm Shelters is a licensed and insured provider, ready to help you secure your home. Contact us today for a free estimate or if you have questions about emergency storm shelter installation: (903) 884-7210.
+By combining a robust storm shelter with a comprehensive preparedness plan, residents of Sherman, TX, and the Texoma area can significantly enhance their safety and resilience against the unpredictable nature of tornadoes. Don't wait for the next severe weather event to consider your options. Contact us today for a free estimate or if you have questions about emergency storm shelter installation: (903) 884-7210.
 
 ## Frequently Asked Questions
 

@@ -21,7 +21,7 @@ faq:
 ---
 In North Texas, severe weather can strike with little warning, turning a calm afternoon into a life-threatening event. When a tornado warning sounds, every second counts, and the last thing you want is to discover your storm shelter is too small for everyone to fit safely and comfortably. Selecting the correct **storm shelter size** isn't just about meeting minimum requirements; it's about ensuring genuine peace of mind and adequate protection for your loved ones during the most critical moments.
 
-At Texoma Storm Shelters, we understand the unique challenges and concerns facing families in Sherman, Grayson, Fannin, and Cooke counties. We're here to help you navigate the process of choosing a safe room that truly fits your family's specific needs, adhering to the highest life-safety standards. Don't leave your family's safety to chance. For a free written estimate on a custom-sized storm shelter designed for your home, contact us today at (903) 884-7210 or email info@texomatornadoshelters.com.
+At Texoma Storm Shelters, we understand the unique challenges and concerns facing families in Sherman, Grayson, Fannin, and Cooke counties. We're here to help you navigate the process of choosing a safe room that truly fits your family's specific needs, adhering to the highest life-safety standards. Don't leave your family's safety to chance. For a free written estimate on a custom-sized storm shelter designed for your home, contact us today at (903) 884-7210.
 
 ## Why Proper Storm Shelter Size Matters for Your Safety
 
@@ -87,21 +87,6 @@ Here's a simplified guide to typical storm shelter sizes and capacities, keeping
 | 9-10                              | 27-30                | 45-55                       | 8' x 7' or 9' x 7'                   | $11,000 - $16,000                |
 
 *Note: These are estimated costs for typical residential installations in the Texoma area and can vary based on materials, features, and site-specific conditions. For an accurate quote, contact us for a free written estimate.*
-
-## Real-World Examples: Texoma Families and Their Shelter Choices
-
-Understanding general guidelines is helpful, but seeing how other families in the Texoma area have made their choices can provide valuable context. Here are a few examples of how local families worked with Texoma Storm Shelters to determine the right **storm shelter size** for their needs.
-
-**Sherman Family Opts for Garage Safe Room**
-The Johnson family in Sherman, with two young children and a large golden retriever, experienced a close call during a severe thunderstorm last spring. They decided an above-ground safe room was essential for their peace of mind. After discussions about their current family size and the possibility of adding another child, they opted for a 6' x 8' garage floor safe room. This 48-square-foot shelter easily accommodates all four family members, their dog, and a comprehensive emergency kit, exceeding the minimum requirements for comfort. The total installed cost for their custom steel safe room was approximately $6,200, including anchoring and a heavy-duty door. They appreciated the quick access directly from their home, a key factor after a tornado warning was issued for Sherman.
-
-**Denison Homeowner Secures Underground Shelter with Rebate**
-Ms. Rodriguez, a retired teacher living in Denison near Lake Texoma, wanted an underground storm shelter for herself and her two visiting grandchildren. She also wanted space for her two small cats and enough room to feel secure without feeling cramped. We helped her choose a 5' x 7' underground shelter, providing 35 square feet of usable space. This size offers ample room for three people, pet carriers, and a robust emergency kit. Ms. Rodriguez was also able to take advantage of a local rebate program, which provided a $3,000 rebate towards her installation, making the total out-of-pocket cost for her high-quality shelter more affordable. This provided significant reassurance after a tornado tracked near Denison just a few years prior. She noted how important it was to have a reliable safe place to go.
-
-**Gunter Family Prioritizes Future Growth with Larger Safe Room**
-A young couple in Gunter, planning to start a family, knew they needed a storm shelter but wanted to future-proof their investment. While currently just two people, they envisioned a family of four or five within the next decade. They chose a spacious 7' x 7' above-ground safe room installed in their attached garage. This 49-square-foot shelter provides abundant space for their current needs, easily holds their emergency supplies, and leaves plenty of room for future children and even guests. The initial investment for this larger, custom-built safe room was around $9,500. By planning ahead, they avoided the potential expense and disruption of upgrading later. This forward-thinking approach is common among new homeowners in growing communities like Gunter, especially with the increasing frequency of severe weather events in Grayson County.
-
-These examples highlight how different family needs, budgets, and future plans influence the final **storm shelter size** decision. Our team at Texoma Storm Shelters works closely with each client to provide tailored solutions.
 
 ## Different Shelter Types and Their Size Implications
 

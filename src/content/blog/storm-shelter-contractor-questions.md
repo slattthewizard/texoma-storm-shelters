@@ -10,13 +10,13 @@ tag: "Storm Protection"
 subtitle: "When a tornado warning blares across North Texas, every second counts. Your family's safety depends on a reliable storm shelter."
 canonical: "https://texomatornadoshelters.com/blog/storm-shelter-contractor-questions/"
 faq:
-  - question: "### What is the primary difference between FEMA P-320 and ICC 500 standards?"
+  - question: "What is the primary difference between FEMA P-320 and ICC 500 standards?"
     answer: "FEMA P-320 is a guidance document for residential safe rooms, providing recommendations for design and construction. ICC 500 is a higher-level, more comprehensive standard adopted by building codes, specifying minimum requirements for both residential and community safe rooms, including wind pressure resistance and projectile impact testing. All our shelters meet or exceed both sets of requirements."
-  - question: "### How long does a typical storm shelter installation take?"
+  - question: "How long does a typical storm shelter installation take?"
     answer: "The installation timeline varies based on the type of shelter and site conditions. An above-ground safe room might take a single day, while a garage floor or outdoor underground shelter could require 2-3 days for excavation, concrete work, and final installation. We provide a clear timeline in your free written estimate."
-  - question: "### Do I need a permit to install a storm shelter in North Texas?"
+  - question: "Do I need a permit to install a storm shelter in North Texas?"
     answer: "Yes, most storm shelter installations require a local building permit to ensure compliance with city and county codes. Texoma Storm Shelters handles the entire permitting process for you in Sherman, Denison, Pottsboro, and across Grayson, Fannin, and Cooke counties, simplifying the experience."
-  - question: "### What kind of maintenance is required for a storm shelter?"
+  - question: "What kind of maintenance is required for a storm shelter?"
     answer: "Storm shelters generally require minimal maintenance. We recommend periodically checking the door's hinges, latches, and seals for proper function, ensuring ventilation systems are clear, and inspecting for any signs of water intrusion, especially for underground units. We provide a detailed maintenance guide with every installation."
 ---
 When a tornado warning blares across North Texas, every second counts. Your family's safety depends on a reliable storm shelter. But choosing the right shelter is only half the battle; selecting the right installer is just as critical. Many homeowners in Sherman, Denison, and across the Texoma region invest in peace of mind, only to realize later they overlooked crucial details. Knowing the right **questions for storm shelter installer** can make all the difference, ensuring your investment truly protects you when severe weather strikes.
@@ -41,7 +41,7 @@ The effectiveness of any storm shelter hinges on its design and adherence to est
 
 Your first question should always be: "Does this storm shelter meet or exceed FEMA P-320 and ICC 500 standards?" These are the gold standards for tornado and hurricane safe rooms. FEMA P-320 provides guidance for residential safe rooms, while ICC 500 outlines design and construction requirements for both residential and community safe rooms. Any reputable installer will readily confirm compliance and be able to explain how their products meet these critical specifications, including wind pressure resistance and projectile impact testing. You can review these guidelines yourself at [FEMA.gov](https://www.fema.gov/emergency-managers/risk-management/safe-rooms).
 
-Next, delve into the materials used. What type of steel or concrete is utilized? What is the gauge of the steel or the PSI of the concrete? How are the walls, ceiling, and door constructed? A robust door, often weighing hundreds of pounds and featuring multiple locking points, is a defining characteristic of a true safe room. For example, a family in Sherman recently opted for an underground shelter with a 1/4-inch steel plate door and three heavy-duty locking bolts, ensuring superior protection against high winds and flying debris for their $6,200 investment.
+Next, delve into the materials used. What type of steel or concrete is utilized? What is the gauge of the steel or the PSI of the concrete? How are the walls, ceiling, and door constructed? A robust door, often weighing hundreds of pounds and featuring multiple locking points, is a defining characteristic of a true safe room.
 
 Ask about the anchoring system. How will the shelter be secured to the foundation or ground? Proper anchoring is crucial to prevent the shelter from shifting or lifting during extreme winds. For above-ground safe rooms, this involves specific bolts and attachment methods to the concrete slab. For underground shelters, it concerns the foundation design and excavation process.
 
@@ -97,7 +97,7 @@ First, ask about the warranty. What exactly does it cover? Is there a warranty o
 
 Next, inquire about maintenance recommendations. While storm shelters are designed to be durable, some routine checks are always advisable. Does the installer provide a maintenance guide? This might include checking the door hinges and latches, ensuring ventilation is clear, and inspecting for water intrusion, especially for underground units. Regular, simple maintenance helps ensure your shelter is always ready for use. You can also find helpful tips on our blog post about [/blog/storm-shelter-maintenance-tips/].
 
-Finally, ask about emergency support. Does the company have an emergency line or contact for severe weather events? While the primary purpose of a shelter is to protect you, knowing you have a point of contact for urgent questions or concerns related to your shelter's performance during or after a storm can be incredibly reassuring. Texoma Storm Shelters offers an emergency line specifically for severe weather events and storm shelter installation support.
+Finally, ask about emergency support. Does the company have an emergency line or contact for severe weather events? While the primary purpose of a shelter is to protect you, knowing you have a point of contact for urgent questions or concerns related to your shelter's performance during or after a storm can be incredibly reassuring.
 
 ## What to Expect During and After Installation
 
@@ -113,7 +113,7 @@ You should also receive all relevant documentation. This includes your warranty 
 
 Lastly, ask about registering your storm shelter. In some areas, emergency services benefit from knowing the location of storm shelters to assist with post-storm recovery efforts. Texoma Storm Shelters can advise you on any local registration processes in Grayson, Fannin, or Cooke counties.
 
-Choosing a storm shelter is a significant decision for your family's safety. By asking these comprehensive questions, you equip yourself to select a reliable installer and a compliant, durable storm shelter. Texoma Storm Shelters is dedicated to providing straightforward answers and transparent service to our North Texas neighbors. We invite you to contact us for a free estimate and experience the difference of working with a life-safety expert. Reach out to us at (903) 884-7210 or email info@texomatornadoshelters.com to start your journey towards ultimate storm protection.
+Choosing a storm shelter is a significant decision for your family's safety. By asking these comprehensive questions, you equip yourself to select a reliable installer and a compliant, durable storm shelter. Texoma Storm Shelters is dedicated to providing straightforward answers and transparent service to our North Texas neighbors. We invite you to contact us for a free estimate and experience the difference of working with a life-safety expert. Reach out to us at (903) 884-7210 to start your journey towards ultimate storm protection.
 
 ## Frequently Asked Questions
 

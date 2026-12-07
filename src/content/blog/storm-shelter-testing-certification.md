@@ -33,7 +33,7 @@ Such forces can turn everyday objects into lethal projectiles, ripping apart hom
 
 When you invest in a storm shelter, you are investing in life safety. `Storm shelter certification` is the assurance that your shelter has been independently tested and verified to meet specific, nationally recognized standards for tornado protection. Without certification, a shelter is simply an unproven structure. It offers no guarantee that it will perform as expected during a direct hit from a tornado. This distinction is critical because an uncertified shelter could fail, putting lives at risk rather than saving them.
 
-Certified shelters demonstrate adherence to strict design, material, and construction requirements established by experts in structural engineering and severe weather protection. This means they are engineered to resist specific wind pressures, withstand direct impacts from flying debris, and provide a secure environment for occupants. For a free written estimate on a certified storm shelter for your North Texas home or business, call us today at (903) 884-7210 or email info@texomatornadoshelters.com.
+Certified shelters demonstrate adherence to strict design, material, and construction requirements established by experts in structural engineering and severe weather protection. This means they are engineered to resist specific wind pressures, withstand direct impacts from flying debris, and provide a secure environment for occupants. For a free written estimate on a certified storm shelter for your North Texas home or business, call us today at (903) 884-7210.
 
 ## FEMA P-320: The Foundation of Safe Room Standards
 
@@ -57,10 +57,6 @@ Beyond impact, shelters also undergo wind pressure testing. This evaluates how w
 
 For homeowners in the Texoma region, `storm shelter certification` translates directly into peace of mind. It means your investment is proven to offer the highest level of protection available against tornadoes. When a shelter is certified, you know it has been independently verified to meet stringent standards like FEMA P-320 or ICC 500. This is not just a marketing claim; it is a guarantee backed by scientific testing and engineering expertise.
 
-Consider a family in Sherman, for example. After a close call with an EF-2 tornado that touched down just miles from their neighborhood, they decided to invest in an above-ground safe room. Their certified unit, installed for $6,200, provides protection designed to withstand 250 mph winds and direct debris impacts. They now have the confidence that their safe room meets strict impact and pressure standards, ensuring their safety when severe weather threatens. You can explore options like theirs on our [/above-ground-safe-rooms/] page, or find local information on our [/storm-shelters-sherman-tx/] page.
-
-Another example is a Pottsboro homeowner who installed a garage floor shelter for $4,500. They diligently applied for and received a $3,000 rebate through a local program, significantly reducing their out-of-pocket cost for a certified unit. This demonstrates how financial assistance can make certified protection more accessible. We offer various [/garage-floor-shelters/] and guide customers on rebates, as detailed in our [/blog/grayson-county-storm-shelter-rebate/] article.
-
 Even businesses benefit. A small manufacturing facility in Denison retrofitted their building with a commercial storm shelter. While the exact cost varies by size and complexity, their investment ensures their employees have a designated, certified safe space during severe weather. This proactive approach protects lives and demonstrates a commitment to employee safety. Learn more about options for businesses on our [/commercial-storm-shelters/] page and local options at [/storm-shelters-denison-tx/].
 
 ## Choosing a Certified Storm Shelter for Your Property
@@ -77,9 +73,9 @@ Here is a general cost breakdown for certified storm shelters in North Texas:
 | Underground Shelter    | $4,500 - $8,000                       | Structural integrity, entry/exit, seal |
 | Garage Floor Shelter   | $4,000 - $7,500                       | Lid strength, sealing, anchoring       |
 
-These costs reflect the superior materials, engineering, and independent testing required for certified products. For more detailed information on pricing, please visit our [/storm-shelter-cost/] page. At Texoma Storm Shelters, we provide free written estimates for all our certified safe rooms and shelters. Contact us at info@texomatornadoshelters.com to discuss your options for [/underground-storm-shelters/] or any other type of shelter.
+These costs reflect the superior materials, engineering, and independent testing required for certified products. For more detailed information on pricing, please visit our [/storm-shelter-cost/] page. At Texoma Storm Shelters, we provide free written estimates for all our certified safe rooms and shelters. Call (903) 884-7210 to discuss your options for [/underground-storm-shelters/] or any other type of shelter.
 
-Choosing a certified storm shelter is not just about compliance; it is about making an informed decision for the safety of everyone in your home or business. Do not wait for the next severe storm. Ensure your family or employees are protected with a certified storm shelter from Texoma Storm Shelters. Call us at (903) 884-7210 for immediate assistance or a free estimate. Our emergency line is always available for severe weather and storm shelter installation needs.
+Choosing a certified storm shelter is not just about compliance; it is about making an informed decision for the safety of everyone in your home or business. Do not wait for the next severe storm. Ensure your family or employees are protected with a certified storm shelter from Texoma Storm Shelters. Call us at (903) 884-7210 for immediate assistance or a free estimate.
 
 ## Frequently Asked Questions
 

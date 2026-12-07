@@ -86,9 +86,7 @@ Garage floor shelters require cutting into your existing concrete slab. The thic
 
 ### Example: Garage Floor Shelter in Denison
 
-A homeowner in Denison, TX, recently opted for a 6'x8' garage floor shelter for their family of six. Their garage slab was a standard 4-inch reinforced concrete. The initial estimate for the shelter and installation was $6,500. During the site assessment, our team discovered a minor utility line running close to the preferred location, requiring a slight adjustment to the shelter's placement and careful cutting, adding about $300 to the total. The final cost, including professional installation and concrete repair, was $6,800. This example highlights how site specifics can slightly alter initial projections.
-
-Ready to understand the specific costs for your property? Don't wait for the next storm. Contact Texoma Storm Shelters today for a free, no-obligation written estimate. You can reach us at (903) 884-7210 or email info@texomatornadoshelters.com.
+Ready to understand the specific costs for your property? Don't wait for the next storm. Contact Texoma Storm Shelters today for a free, no-obligation written estimate. You can reach us at (903) 884-7210.
 
 ## Navigating Permits, Rebates, and Financing for Your Storm Shelter
 
@@ -121,10 +119,6 @@ For many families, spreading the cost of a storm shelter over time makes this vi
 *   **Personal Loans:** Banks and credit unions offer personal loans that can be used for home improvement projects, including storm shelters.
 *   **Contractor Financing:** Texoma Storm Shelters can discuss potential financing partners or options to help you secure your shelter without a large upfront payment. We believe safety should be accessible.
 
-### Local Case Study: Rebate Success in Van Alstyne
-
-A family in Van Alstyne, TX, decided to install an above-ground safe room in their garage. The total cost, including professional installation, was $7,500. They diligently applied for the Grayson County Storm Shelter Rebate Program shortly after it opened for applications. Their application was approved, and they received a $3,000 rebate, bringing their out-of-pocket expense down to $4,500. This demonstrates the significant impact rebates can have on the final cost for homeowners in our service area.
-
 ## Comparing Storm Shelter Installation Costs: A Breakdown
 
 To give you a clearer picture of what to expect, here is a general cost breakdown for different types of storm shelters, including professional installation in the North Texas area. These figures are estimates and can vary based on the specific factors discussed above.
@@ -144,9 +138,7 @@ When it comes to protecting your family or business from severe weather, choosin
 
 ### Licensed, Insured, and Experienced
 
-We are licensed and insured, providing you with peace of mind that your storm shelter installation is handled by qualified professionals. Our team has extensive experience installing a variety of shelters across Sherman, Denison, Pottsboro, Whitesboro, Van Alstyne, Gunter, and the wider Grayson, Fannin, and Cooke counties. We understand the unique soil conditions and local building codes of our service area.
-
-Our emergency line for severe weather and storm shelter installation demonstrates our commitment to rapid response when you need it most.
+ We understand the unique soil conditions and local building codes of our service area.
 
 ### Transparent Pricing and No Hidden Fees
 
@@ -160,12 +152,6 @@ Every shelter we install meets or exceeds the rigorous standards set by FEMA P-3
 
 As a local North Texas company, we understand the specific weather patterns and community needs of our region. From the historic tornado alley to the rapid development of our communities, we are committed to enhancing safety for our neighbors. We're not just installing shelters; we're building safer communities, one family at a time.
 
-### Real-World Application: Whitesboro Safe Room
-
-A small business owner in Whitesboro, TX, needed a commercial-grade safe room integrated into their existing facility to protect employees. After a comprehensive site visit, we determined an 8'x10' above-ground safe room was the best solution, anchored directly to their concrete slab. Due to the specific steel gauge and internal reinforcements required for a commercial application, the total investment for this project was $12,500. The owner appreciated our detailed breakdown of costs and adherence to commercial safe room requirements.
-
-Choosing Texoma Storm Shelters means choosing a partner dedicated to your safety. We're here to answer your questions, provide expert advice, and deliver a storm shelter solution that fits your needs and budget.
-
 ## Maximizing Value and Safety: Your Investment in Protection
 
 Understanding the various **storm shelter installation cost factors** is the first step toward making a wise investment in your family's safety. While the initial cost can seem substantial, it's crucial to view a storm shelter as a long-term asset that provides invaluable protection and peace of mind during severe weather events.
@@ -174,7 +160,7 @@ Texoma Storm Shelters is dedicated to providing high-quality, FEMA-compliant sto
 
 Don't leave your family's safety to chance. Severe weather is an undeniable reality in North Texas. By understanding the factors that influence cost, exploring available rebates, and choosing a reputable installer, you can make an informed decision that secures your peace of mind.
 
-For a free written estimate tailored to your specific needs and property, contact us today. Our expert team is ready to discuss your options and help you take the essential step towards ultimate storm protection. Call us at (903) 884-7210 or email info@texomatornadoshelters.com. We are here to help you navigate your options and find the perfect storm shelter solution.
+For a free written estimate tailored to your specific needs and property, contact us today. Our expert team is ready to discuss your options and help you take the essential step towards ultimate storm protection. Call us at (903) 884-7210. We are here to help you navigate your options and find the perfect storm shelter solution.
 
 ## Frequently Asked Questions
 

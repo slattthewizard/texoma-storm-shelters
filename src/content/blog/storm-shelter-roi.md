@@ -39,7 +39,7 @@ The most compelling reason for a storm shelter investment is the unparalleled sa
 
 Our storm shelters and safe rooms are constructed to meet or exceed the rigorous standards set by FEMA P-320 and ICC-500. These guidelines ensure that shelters can withstand the extreme forces of an EF5 tornado, including direct wind loads and impacts from flying debris. We take these standards seriously because your family's safety depends on it. A properly installed storm shelter provides a robust barrier against the most devastating natural disasters.
 
-Beyond the physical protection, the psychological relief a storm shelter offers is immense. Families with a shelter report significantly reduced stress and anxiety during severe weather events. Parents know their children have a secure place, and homeowners feel a greater sense of control and preparedness. This immediate return on investment in the form of safety and mental well-being is often cited as the primary driver for installation. Texoma Storm Shelters is licensed and insured, providing an emergency line for severe weather and storm shelter installation. We are committed to ensuring your family's safety.
+Beyond the physical protection, the psychological relief a storm shelter offers is immense. Families with a shelter report significantly reduced stress and anxiety during severe weather events. Parents know their children have a secure place, and homeowners feel a greater sense of control and preparedness. This immediate return on investment in the form of safety and mental well-being is often cited as the primary driver for installation. We are committed to ensuring your family's safety.
 
 ## Long-Term Value: A Smart Financial Storm Shelter Investment
 
@@ -69,16 +69,6 @@ Here is a general cost comparison for common storm shelter types in North Texas.
 
 For a detailed breakdown of costs and factors, visit our /blog/storm-shelter-cost-guide/.
 
-## Local Case Examples: Realizing Your Storm Shelter Investment in Texoma
-
-Understanding the practical application of a storm shelter investment in our local communities helps clarify its value. Texoma Storm Shelters has installed numerous units across Grayson, Fannin, and Cooke counties, each providing unique benefits to the homeowners. These examples illustrate how residents in your area are securing their safety and enhancing their properties.
-
-In Sherman, a family recently invested in an above-ground safe room for their new home, costing approximately $7,800. They chose this option for its easy accessibility for elderly family members and its integration into their garage. During a severe thunderstorm last spring that brought damaging winds close to their neighborhood, they quickly and safely sheltered inside. The family expressed profound relief, stating that the peace of mind alone was worth every dollar, especially considering the rapid onset of the storm. This safe room protected them when a tornado touched down just miles away.
-
-A homeowner in Denison installed an underground storm shelter for $6,200. This individual was able to take advantage of the Grayson County storm shelter rebate program, which provided a $3,000 rebate, effectively reducing their out-of-pocket cost to $3,200. This significant saving made the storm shelter investment even more attractive. The rebate program is a powerful incentive for residents in Grayson County to enhance their home safety. You can find more information about local rebates on our blog at /blog/grayson-county-storm-shelter-rebate/.
-
-Another example comes from Van Alstyne, where a family opted for a garage floor shelter at a cost of about $5,900. Their decision was driven by the desire for a discreet yet readily accessible shelter that did not consume valuable yard space or require a separate structure. When a tornado warning was issued for Fannin County last fall, they seamlessly moved from their living room into the hidden shelter within minutes. This practical solution provided immediate safety and convenience, reinforcing their belief that it was a wise and necessary investment for their North Texas home.
-
 ## Navigating Costs, Rebates, and Financing Options
 
 The cost of a storm shelter is a primary consideration for any homeowner. Texoma Storm Shelters believes in transparent pricing and provides free written estimates tailored to your specific needs and property. We work with you to find a solution that fits your budget while upholding the highest safety standards. The initial investment covers the shelter unit, professional installation, and adherence to all local codes and FEMA/ICC guidelines.
@@ -91,9 +81,9 @@ Understanding all cost factors is crucial. This includes the type of shelter, it
 
 Selecting the right storm shelter provider is as critical as choosing the shelter itself. You need a company that is not only knowledgeable and experienced but also deeply committed to your safety and satisfaction. Texoma Storm Shelters meets these criteria, providing expert service throughout Grayson, Fannin, and Cooke counties. Our local expertise ensures that your shelter is installed correctly and complies with all regional building codes and weather patterns.
 
-We are a licensed and insured company, giving you confidence in our professional standards and the quality of our work. Our team is trained in the latest installation techniques and adheres strictly to FEMA P-320 and ICC-500 standards for every project. This commitment to excellence means your storm shelter investment is secure and reliable. We understand the specific threats posed by North Texas weather and design our solutions accordingly.
+ Our team is trained in the latest installation techniques and adheres strictly to FEMA P-320 and ICC-500 standards for every project. This commitment to excellence means your storm shelter investment is secure and reliable. We understand the specific threats posed by North Texas weather and design our solutions accordingly.
 
-Beyond installation, we offer an emergency line for severe weather and storm shelter installation. This means you have a trusted partner ready to assist, especially when the weather turns dangerous. Our straightforward North Texas tone, practical advice, and reassuring approach make the process clear and stress-free. For a transparent discussion about your storm shelter needs, call us at (903) 884-7210 or email info@texomatornadoshelters.com for a free written estimate. Protect your home and loved ones with a certified storm shelter from Texoma Storm Shelters.
+ This means you have a trusted partner ready to assist, especially when the weather turns dangerous. Our straightforward North Texas tone, practical advice, and reassuring approach make the process clear and stress-free. For a transparent discussion about your storm shelter needs, call us at (903) 884-7210 for a free written estimate. Protect your home and loved ones with a certified storm shelter from Texoma Storm Shelters.
 
 ## Frequently Asked Questions
 

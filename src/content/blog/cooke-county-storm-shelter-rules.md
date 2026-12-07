@@ -26,7 +26,7 @@ When considering a storm shelter in Cooke County, it's important to understand t
 
 Most notably, these local ordinances, if they exist, will point to the Federal Emergency Management Agency (FEMA) publications and the International Code Council (ICC) standards. These are the authoritative benchmarks for storm shelter and safe room construction nationwide. A reputable storm shelter installer in Cooke County will always build to these proven standards, regardless of specific local mandates, because they represent the minimum requirements for truly life-saving protection. This proactive approach ensures your shelter offers the highest level of safety.
 
-For a free, written estimate on a code-compliant storm shelter installation for your Cooke County home or business, contact Texoma Storm Shelters today at (903) 884-7210 or email info@texomatornadoshelters.com. We are licensed and insured, ready to answer your questions and guide you through the process.
+For a free, written estimate on a code-compliant storm shelter installation for your Cooke County home or business, contact Texoma Storm Shelters today at (903) 884-7210.
 
 ## FEMA P-320 and ICC-500: The Gold Standard for Safe Room Construction
 
@@ -83,11 +83,7 @@ During the installation:
 *   **Anchoring:** Utilizing engineered anchoring systems that meet FEMA P-320 and ICC-500 requirements, connecting the shelter securely to the foundation.
 *   **Quality Materials:** We use only certified, impact-resistant materials for the shelter structure, door, and ventilation system.
 
-Some cities may require inspections at various stages of construction or upon completion to verify compliance. Texoma Storm Shelters coordinates with local inspectors as needed, ensuring every step of your installation meets or exceeds expectations. Our commitment to licensed and insured service guarantees a safe, compliant installation.
-
-**Local Case Example: Gainesville Family's Underground Shelter**
-
-In late 2023, a family in Gainesville, Cooke County, decided to install an underground storm shelter beneath their existing garage floor. They contacted Texoma Storm Shelters, concerned about the potential for tornadoes after a close call during a spring storm. Their primary concern was ensuring the shelter met all safety guidelines, especially regarding proper anchoring given their clay soil. After a thorough site assessment, we recommended a reinforced steel underground shelter designed for a family of six. The total cost for the shelter, excavation, and installation, including a new concrete pour for the garage floor, came to approximately $6,200. We assisted the family with checking local Gainesville city permit requirements, which primarily referenced ICC-500 for structural integrity. The installation was completed in two days, providing them with immediate peace of mind and a secure refuge.
+Some cities may require inspections at various stages of construction or upon completion to verify compliance. Texoma Storm Shelters coordinates with local inspectors as needed, ensuring every step of your installation meets or exceeds expectations.
 
 ## Understanding Storm Shelter Costs, Rebates, and Value in the Texoma Region
 

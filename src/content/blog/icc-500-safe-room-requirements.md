@@ -21,7 +21,7 @@ faq:
 ---
 North Texas faces a significant threat from severe weather, with tornadoes capable of devastating communities and businesses in moments. When an EF-3, EF-4, or even an EF-5 tornado strikes, standard construction offers little protection. This is why understanding and implementing the ICC-500 standard for safe rooms is not just good practice, but a critical life-safety measure for commercial buildings, schools, and community centers across Sherman, Denison, and the wider Texoma region. A properly designed and installed **ICC 500 safe room** provides near-absolute protection against extreme winds and flying debris, offering peace of mind when the sirens blare.
 
-At Texoma Storm Shelters, we specialize in building and installing safe rooms that meet or exceed these rigorous standards. Our commitment is to ensure your facility has a secure refuge when it matters most. For a free written estimate on a compliant safe room for your property, call us at (903) 884-7210 or email info@texomatornadoshelters.com today.
+At Texoma Storm Shelters, we specialize in building and installing safe rooms that meet or exceed these rigorous standards. Our commitment is to ensure your facility has a secure refuge when it matters most. For a free written estimate on a compliant safe room for your property, call us at (903) 884-7210 today.
 
 ## Understanding the ICC 500 Standard for Safe Rooms
 
@@ -73,26 +73,6 @@ By addressing these stringent requirements, an ICC 500 safe room provides a leve
 ## Commercial and Community ICC 500 Safe Room Applications in North Texas
 
 The need for robust storm protection is evident across North Texas, especially in rapidly growing areas like Sherman, Denison, and Van Alstyne. Businesses, schools, and community organizations have a responsibility to protect their occupants, and an ICC 500 compliant safe room is the most effective way to do so. Here are a few realistic local examples demonstrating the application and impact of these critical structures.
-
-### Case Example 1: Sherman ISD Elementary School Safe Room Addition
-
-In response to increasing tornado activity in Grayson County, the Sherman Independent School District decided to add an **ICC 500 safe room** to a new elementary school wing. This addition was designed to serve as both a gymnasium during normal school hours and a safe haven for up to 300 students and staff during severe weather events. The design incorporated reinforced concrete walls, a steel-reinforced roof, and a missile-resistant entry system.
-
-The total cost for this dedicated safe room addition, including site preparation, specialized doors, and mechanical ventilation, was approximately $450,000. This investment ensures that hundreds of children and educators have immediate, secure shelter within the school building itself. The project also qualified for a federal grant, significantly offsetting the initial outlay. Texoma Storm Shelters assisted with the design consultation and managed the installation of the core shelter components, ensuring full compliance with ICC 500.
-
-### Case Example 2: Denison Manufacturing Plant Employee Shelter
-
-A manufacturing plant in Denison, employing over 150 people across multiple shifts, recognized the need for an on-site storm shelter. Their existing facility offered limited protection. Texoma Storm Shelters designed and installed an above-ground **ICC 500 safe room** capable of accommodating all employees within a designated corner of their main warehouse. This 1,500 square foot steel-plate safe room was anchored directly into the existing concrete slab and featured a robust, double-door entry system.
-
-The installation cost for this commercial safe room was around $180,000. This included all necessary structural modifications, ventilation systems, and impact-resistant components. The plant managers found this a reasonable investment for the safety of their workforce, especially given the plant's location in a known tornado risk zone. They also explored /blog/storm-shelter-tax-deduction/ options to maximize their investment.
-
-### Case Example 3: Van Alstyne Church Community Shelter
-
-A growing church in Van Alstyne sought to expand its facilities and include a multi-purpose room that could double as a community storm shelter. This room was designed to hold up to 100 people and be accessible to the public during severe weather. The new construction incorporated an **ICC 500 safe room** within the main building footprint. This involved specific structural reinforcement, a hardened roof, and a secure entryway.
-
-The cost associated with making this multi-purpose room ICC 500 compliant, beyond standard construction, was approximately $75,000. The church was also able to secure a $3,000 rebate from Grayson County for meeting specific storm shelter criteria, which helped offset some of the specialized construction costs. The project serves as a vital resource, not just for the congregation but for the wider Van Alstyne community when severe weather threatens. Our team provided expert guidance throughout the design and construction phases.
-
-These examples highlight the diverse applications and critical importance of ICC 500 safe rooms across different sectors in North Texas. Investing in such a structure is an investment in human life and community resilience.
 
 ## Cost Considerations for an ICC 500 Safe Room
 
@@ -174,9 +154,9 @@ Determine your budget early in the process. Remember to factor in not just the i
 
 ### Partner with a Qualified Expert
 
-The most critical decision is choosing a reputable and experienced storm shelter contractor. Texoma Storm Shelters has a proven track record of designing and installing ICC 500 compliant safe rooms throughout Sherman, Texoma, and North Texas. We are licensed and insured, with a deep understanding of the standards and local building codes. Our team ensures that every aspect of your safe room, from initial design to final inspection, meets the highest standards of safety and quality.
+The most critical decision is choosing a reputable and experienced storm shelter contractor. Our team ensures that every aspect of your safe room, from initial design to final inspection, meets the highest standards of safety and quality.
 
-When lives are on the line, there is no room for compromise. An ICC 500 compliant safe room provides the assurance that your employees, students, or community members will have a secure refuge during the most severe weather. For a free, no-obligation consultation and written estimate, contact Texoma Storm Shelters today at (903) 884-7210 or email info@texomatornadoshelters.com. We are your authoritative life-safety experts in North Texas.
+When lives are on the line, there is no room for compromise. An ICC 500 compliant safe room provides the assurance that your employees, students, or community members will have a secure refuge during the most severe weather. For a free, no-obligation consultation and written estimate, contact Texoma Storm Shelters today at (903) 884-7210. We are your authoritative life-safety experts in North Texas.
 
 ## Frequently Asked Questions
 

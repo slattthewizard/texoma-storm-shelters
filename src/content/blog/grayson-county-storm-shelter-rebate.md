@@ -33,7 +33,7 @@ A purpose-built storm shelter or safe room, constructed to stringent FEMA P-320 
 
 The Grayson County Storm Shelter Rebate Program is designed to encourage residents to install safe rooms and storm shelters that meet federal guidelines. While specific program details, funding cycles, and application periods can vary, the core intent remains consistent: to reduce the financial burden of purchasing and installing a certified storm shelter. This program typically operates on a reimbursement model, meaning you pay for the installation upfront and then receive a percentage of the cost back after verification.
 
-The program often covers up to 50% of the total cost of your storm shelter, including materials and installation. This significant reduction can make a substantial difference in your budget, transforming a major investment into an achievable one. To benefit fully from this **grayson county storm shelter rebate**, it is essential to work with a licensed and insured contractor like Texoma Storm Shelters. We ensure your installation adheres to all necessary safety standards and program requirements, streamlining your application process. If you are ready to explore your options and get a free written estimate for a compliant safe room, contact us today at (903) 884-7210.
+The program often covers up to 50% of the total cost of your storm shelter, including materials and installation. This significant reduction can make a substantial difference in your budget, transforming a major investment into an achievable one. We ensure your installation adheres to all necessary safety standards and program requirements, streamlining your application process. If you are ready to explore your options and get a free written estimate for a compliant safe room, contact us today at (903) 884-7210.
 
 ## Eligibility Criteria for Your Grayson County Safe Room Rebate
 
@@ -53,7 +53,7 @@ Many rebate programs require pre-approval before you begin construction or insta
 
 ### Use of a Licensed and Insured Contractor
 
-To ensure the quality and safety of your storm shelter installation, programs typically mandate the use of a licensed and insured contractor. This protects you, the homeowner, and guarantees that the work is performed by qualified professionals who understand local codes and safety standards. Texoma Storm Shelters is fully licensed and insured, providing expert installation services across Grayson County. Our team is familiar with the documentation and installation requirements often associated with rebate programs.
+To ensure the quality and safety of your storm shelter installation, programs typically mandate the use of a licensed and insured contractor. This protects you, the homeowner, and guarantees that the work is performed by qualified professionals who understand local codes and safety standards. Our team is familiar with the documentation and installation requirements often associated with rebate programs.
 
 ## Step-by-Step: Applying for the Grayson County Rebate
 
@@ -62,7 +62,7 @@ Applying for the Grayson County Safe Room Rebate Program involves several key st
 1.  **Initial Inquiry and Program Confirmation:** Begin by confirming the program's current status and application period. This information is typically available through the Grayson County Office of Emergency Management or a designated county department. They can provide official guidelines and application forms.
 2.  **Pre-Application or Expression of Interest:** Many programs start with a pre-application or an expression of interest form. This helps the program administrators gauge demand and prioritize applications. You may need to provide basic contact information and details about your property.
 3.  **Receive Pre-Approval or Notification:** If your initial application is accepted and funds are available, you will receive a pre-approval letter or notification. This is your green light to proceed with obtaining quotes and planning your installation. *Do not begin construction before receiving this approval.*
-4.  **Obtain Quotes from Qualified Contractors:** Contact reputable, licensed, and insured storm shelter installers like Texoma Storm Shelters. We will provide a detailed, written estimate for a FEMA P-320 and ICC-500 compliant safe room. This estimate will be crucial for your full application. Be sure to discuss the types of shelters that best fit your needs, whether it is an [above-ground safe room](/above-ground-safe-rooms/) or an [underground storm shelter](/underground-storm-shelters/).
+4. We will provide a detailed, written estimate for a FEMA P-320 and ICC-500 compliant safe room. This estimate will be crucial for your full application. Be sure to discuss the types of shelters that best fit your needs, whether it is an [above-ground safe room](/above-ground-safe-rooms/) or an [underground storm shelter](/underground-storm-shelters/).
 5.  **Submit Full Application with Documentation:** Once you have your contractor's quote, you will complete the full application package. This typically includes:
     *   The signed application form.
     *   Proof of homeownership (deed, tax statement).
@@ -118,24 +118,6 @@ Understanding the financial aspect is key. While costs vary based on size, type,
 *Note: These are estimated costs and rebate amounts. Actual figures depend on specific program caps, shelter features, and installation complexity. A free written estimate from Texoma Storm Shelters provides precise figures.*
 
 This table clearly illustrates how the **grayson county storm shelter rebate** can significantly reduce the financial barrier to installing a life-saving safe room. For more detailed information on pricing, you can visit our [storm shelter cost page](/storm-shelter-cost/).
-
-## Real-World Savings: Grayson County Rebate Examples
-
-To truly appreciate the impact of the Grayson County Safe Room Rebate Program, let us look at a few realistic scenarios from local communities within our service area. These examples illustrate how homeowners can leverage the program to secure their families against severe weather.
-
-### Sherman, TX: Garage Floor Shelter for the Jones Family
-
-The Jones family in Sherman, TX, had long wanted a storm shelter but found the upfront cost daunting. After learning about the Grayson County rebate, they contacted Texoma Storm Shelters. We helped them choose a 6-person garage floor shelter, ideal for their two-car garage. The total installation cost was $9,000, including excavation and concrete work. Through the rebate program, the Jones family received a **$4,500 rebate**, effectively cutting their out-of-pocket expense in half. This decision gave them immense peace of mind, especially during the spring storm season that frequently brings tornado watches to the Sherman area.
-
-### Denison, TX: Above-Ground Safe Room for the Rodriguez Household
-
-In Denison, the Rodriguez family needed an accessible solution due to an elderly parent living with them. An above-ground safe room installed in their home's utility room proved to be the perfect fit. This steel safe room, measuring 8x8 feet and fully compliant with FEMA P-320 standards, cost $12,400 to install. With the Grayson County rebate, the Rodriguez family qualified for a **$6,200 rebate**. This significant saving allowed them to invest in a larger, more comfortable safe room that provides easy access for everyone in their household, ensuring they are prepared for the sudden storms that can impact Lake Texoma communities.
-
-### Pottsboro, TX: Outdoor Underground Shelter for the Davidsons
-
-The Davidson family in Pottsboro, living near the lake, wanted an outdoor underground shelter that wouldn't intrude on their home's interior space. Texoma Storm Shelters installed an 8-person underground shelter in their backyard, strategically placed for quick access. The total cost for this robust, buried shelter, including all site preparation and concrete work, was $6,000. The Davidsons successfully applied for and received a **$3,000 rebate** from Grayson County. They now have a secure refuge, knowing they are protected when severe weather, often accompanied by high winds and hail, threatens the Pottsboro area.
-
-These examples highlight the tangible financial benefits and the invaluable safety that the Grayson County Safe Room Rebate Program provides to residents. Texoma Storm Shelters is dedicated to helping more families in our community achieve this same level of protection.
 
 ## Beyond the Rebate: Your Next Steps for Storm Safety
 

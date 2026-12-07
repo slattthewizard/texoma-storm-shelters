@@ -37,15 +37,13 @@ Choosing the right storm shelter involves considering your property layout, fami
 
 We specialize in three primary types of residential storm shelters: above-ground safe rooms, underground storm shelters, and garage floor shelters. For commercial properties, we also design and install larger, custom solutions. Each type offers distinct advantages in terms of installation, accessibility, and integration with your property.
 
-If you're ready to explore your options and get a clear understanding of costs, contact us today. Call (903) 884-7210 or email info@texomatornadoshelters.com for a free written estimate. We're happy to discuss the best storm shelters for Denison, TX properties.
+If you're ready to explore your options and get a clear understanding of costs, contact us today. Call (903) 884-7210 for a free written estimate. We're happy to discuss the best storm shelters for Denison, TX properties.
 
 ## Above-Ground Safe Rooms: A Smart Choice for Denison Homes
 
 Above-ground safe rooms are increasingly popular in North Texas, offering a convenient and accessible solution for tornado protection. These units are constructed from heavy-gauge steel, reinforced with robust anchoring systems that secure them directly to your home's concrete slab. They are typically installed in a garage, a closet, or an outdoor patio area.
 
 A key advantage of above-ground safe rooms is their accessibility. There are no stairs or ladders, making them ideal for individuals with mobility challenges, the elderly, or young children. They can also double as a secure storage area or a walk-in safe for valuables when not needed for storm protection. Our above-ground safe rooms are engineered to meet and exceed FEMA P-320 and ICC 500 guidelines, ensuring they can withstand extreme wind loads and projectile impacts.
-
-For instance, a homeowner in Sherman recently installed an above-ground safe room in their garage for $7,100. They appreciated the ease of access for their grandparents who visit frequently. When a severe thunderstorm warning was issued last fall, they simply walked into their safe room, avoiding the rush and anxiety of going outdoors. You can learn more about these options on our dedicated page about [above-ground safe rooms](/above-ground-safe-rooms/).
 
 ### Key Features of Our Above-Ground Safe Rooms:
 
@@ -62,8 +60,6 @@ Underground storm shelters offer a traditional and highly effective method of pr
 
 Another popular underground option is the garage floor storm shelter. These are installed directly into your garage floor, typically requiring a concrete cut and excavation. Once installed, the shelter is flush with the garage floor, covered by a heavy-duty, reinforced lid. This design saves yard space and keeps the shelter conveniently located near your home. When closed, you can park your vehicle directly over it.
 
-A family in Pottsboro chose a garage floor storm shelter for $4,500. They liked that it was hidden and didn't take up any yard space. During a tornado watch, they simply moved their car, opened the lid, and descended into their secure space. Our [underground storm shelters](/underground-storm-shelters/) and [garage floor shelters](/garage-floor-shelters/) are built with robust materials and installed with precision to ensure longevity and safety.
-
 ### Benefits of Underground and Garage Floor Shelters:
 
 *   **Maximum Protection:** Earth provides natural buffering against debris and wind.
@@ -75,11 +71,9 @@ A family in Pottsboro chose a garage floor storm shelter for $4,500. They liked 
 
 ## Storm Shelter Cost and Rebates in Grayson County
 
-The investment in a storm shelter is an investment in your family's safety. The cost of a storm shelter in Denison, TX can vary significantly based on type, size, materials, and installation complexity. Generally, residential storm shelters range from $4,000 to $12,000. This includes the unit itself and professional installation by our licensed and insured team.
+The investment in a storm shelter is an investment in your family's safety. The cost of a storm shelter in Denison, TX can vary significantly based on type, size, materials, and installation complexity. Generally, residential storm shelters range from $4,000 to $12,000.
 
 Many residents are surprised to learn about available financial assistance programs. Grayson County, through various federal and state initiatives, sometimes offers rebates or grant programs for storm shelter installation. These programs aim to increase community resilience by making shelters more affordable. For example, the FEMA Hazard Mitigation Grant Program (HMGP) can provide substantial rebates, often covering a significant portion of the installation cost.
-
-A homeowner in Van Alstyne recently received a $3,000 rebate through a local program after installing their above-ground safe room, bringing their net cost down considerably. Staying informed about these opportunities can make a major difference. We can help guide you on potential rebates and provide documentation for your application process. Learn more about typical costs on our [storm shelter cost page](/storm-shelter-cost/) and explore potential savings in our blog post on [Grayson County storm shelter rebates](/blog/grayson-county-storm-shelter-rebate/).
 
 Here is a general cost breakdown for common storm shelter types:
 
@@ -109,18 +103,15 @@ We also consider local regulations and permits for storm shelter installation in
 
 When it comes to protecting your family, choosing the right storm shelter provider is paramount. Texoma Storm Shelters is a locally owned and operated company deeply familiar with the unique needs of Denison, TX, and the wider North Texas region. We are more than just installers; we are life-safety experts committed to providing reliable, certified protection.
 
-We pride ourselves on our straightforward, North Texas approach to business. You'll receive practical advice, transparent pricing, and reassuring service from start to finish. Our team handles every aspect of the installation process with precision and care, from site assessment to final cleanup. We are licensed and insured, giving you peace of mind throughout the project.
-
-A business owner in Gunter recently sought a commercial storm shelter for their employees. After reviewing their needs, we designed and installed a custom safe room large enough for 20 people for $18,500. They appreciated our detailed proposal and the swift, professional installation that minimized disruption to their operations. Our [commercial storm shelters](/commercial-storm-shelters/) are built to the same high standards as our residential units, ensuring everyone's safety.
+We pride ourselves on our straightforward, North Texas approach to business. You'll receive practical advice, transparent pricing, and reassuring service from start to finish. Our team handles every aspect of the installation process with precision and care, from site assessment to final cleanup.
 
 ### Our Commitment to Your Safety:
 
 *   **Expert Guidance:** We help you choose the ideal shelter for your specific situation.
 *   **FEMA & ICC Compliance:** All our shelters meet or exceed national safety standards.
-*   **Professional Installation:** Our licensed and insured team ensures secure, lasting installation.
+
 *   **Transparent Pricing:** Free written estimates with no hidden fees or surprises.
 *   **Local Knowledge:** Deep understanding of Texoma area weather and community needs.
-*   **Emergency Line:** We offer an emergency line for severe weather and storm shelter installation.
 
 Don't leave your family's safety to chance. Severe weather is an undeniable reality in Denison, TX. Investing in a quality storm shelter is one of the most proactive steps you can take to protect those you love. Our team is ready to answer your questions and provide a free, no-obligation estimate.
 

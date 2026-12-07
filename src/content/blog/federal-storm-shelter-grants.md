@@ -31,7 +31,7 @@ These federal initiatives encourage the construction of safe rooms and storm she
 
 For homeowners in Sherman, Denison, and surrounding Texoma communities, understanding the pathway of these funds is crucial. State agencies, like the Texas Division of Emergency Management (TDEM), apply for these federal grants. They then often administer sub-grant programs, making the funds available to local governments, school districts, and sometimes, through specific programs, to individuals. It's a structured process designed to maximize impact and ensure proper use of taxpayer dollars for public safety.
 
-If you are considering a storm shelter for your home or business in North Texas, understanding these programs can help you plan your investment. For a free written estimate on a FEMA P-320 and ICC-500 compliant storm shelter or safe room, contact Texoma Storm Shelters today at (903) 884-7210 or email info@texomatornadoshelters.com.
+If you are considering a storm shelter for your home or business in North Texas, understanding these programs can help you plan your investment. For a free written estimate on a FEMA P-320 and ICC-500 compliant storm shelter or safe room, contact Texoma Storm Shelters today at (903) 884-7210.
 
 ## Key Federal Programs Offering Storm Shelter Grants in Texas
 
@@ -99,9 +99,7 @@ Federal mitigation grants typically require a cost-share. This means the federal
 
 Consider a scenario in Whitesboro, Texas, after a significant tornado event. The city or Grayson County Emergency Management might apply for HMGP funds through TDEM to create a residential safe room rebate program. If successful, they would then announce the program to residents.
 
-*   **Local Case Example 1:** A homeowner in Whitesboro, after a tornado scare, decides to install an underground storm shelter. The county, having secured an HMGP grant, announces a rebate program. The homeowner installs an ICC 500 compliant underground shelter from Texoma Storm Shelters at a total cost of $6,200. After submitting the necessary documentation (receipts, installation photos, proof of compliance), they receive a $3,000 rebate from the county program, effectively reducing their out-of-pocket cost to $3,200. This kind of program makes life-saving protection more attainable for families.
-
-This process highlights why it's critical to work with a reputable, licensed, and insured installer like Texoma Storm Shelters. We understand the technical requirements for grant-eligible shelters and can provide the documentation and certified installations needed to meet program guidelines.
+ We understand the technical requirements for grant-eligible shelters and can provide the documentation and certified installations needed to meet program guidelines.
 
 ## State and Local Initiatives Complementing Federal Storm Shelter Grants
 
@@ -119,8 +117,6 @@ These local programs typically require:
 *   **Pre-approval or Application:** Homeowners may need to apply to the local program before or immediately after installation.
 *   **Compliance:** The shelter must meet FEMA P-320 and ICC 500 standards, and be installed by a licensed professional.
 *   **Documentation:** Proof of installation, receipts, and sometimes inspections are required.
-
-*   **Local Case Example 2:** A family in Denison, concerned about the increasing frequency of severe weather, decides to install an above-ground safe room in their garage. They learn that Grayson County has recently received a federal mitigation grant, administered through TDEM, to offer a rebate for residential safe rooms. They contact Texoma Storm Shelters for an estimate on an ICC-500 compliant safe room. The total installation cost is $4,500. After installation and submitting their documentation to the county, they receive a rebate check for $2,250, cutting their cost in half. This support encourages more families to invest in vital protection.
 
 It is important to remember that these programs are not continuously open. They depend on the availability of federal funding, the occurrence of disasters (for HMGP), and the application cycles set by TDEM and local jurisdictions. Residents interested in such programs should actively monitor their local county and city emergency management websites, as well as the TDEM website, for announcements. You can also review our guide on `/blog/grayson-county-storm-shelter-rebate/` for specific local information.
 
@@ -178,11 +174,9 @@ North Texas is no stranger to severe weather. The threat of tornadoes is a const
 
 Beyond immediate safety, a high-quality storm shelter can also positively impact your home's value and even your insurance premiums. Many insurance companies offer discounts for homes equipped with certified safe rooms, recognizing the reduced risk of injury or structural damage. For more information on this, you might explore our article on `/blog/storm-shelter-roi/`.
 
-*   **Local Case Example 3:** In Gunter, a homeowner decided to install an above-ground safe room, even though no local rebate program was active at the time. The total cost was $7,500. A few years later, when selling their home, the certified safe room was a significant selling point, appealing to buyers concerned about severe weather. The agent noted it added perceived value and helped the home sell quicker, showcasing that the initial investment provided both safety and a tangible return.
-
 Ultimately, the decision to install a storm shelter is about protecting what matters most. Whether or not you receive a grant, choosing a shelter that meets federal standards is paramount. These standards aren't just bureaucratic hurdles; they represent decades of engineering and meteorological research designed to ensure maximum survivability. Texoma Storm Shelters is dedicated to providing these high-standard installations, ensuring your shelter performs when it's needed most.
 
-Don't wait for a disaster to consider your family's safety. Contact Texoma Storm Shelters for a free written estimate on a certified storm shelter or safe room. Call us at (903) 884-7210 or email info@texomatornadoshelters.com to discuss your options.
+Don't wait for a disaster to consider your family's safety. Contact Texoma Storm Shelters for a free written estimate on a certified storm shelter or safe room. Call us at (903) 884-7210 to discuss your options.
 
 ## Partnering with Texoma Storm Shelters for Your Grant-Eligible Installation
 
@@ -191,11 +185,11 @@ Navigating the nuances of federal storm shelter grants and ensuring your install
 Our commitment to installing shelters that meet or exceed FEMA P-320 and ICC 500 standards means that if a federal, state, or local grant program becomes available, your Texoma Storm Shelters installation will likely qualify. We provide:
 
 *   **Expert Guidance:** We can explain the technical specifications required for grant eligibility, helping you understand how our shelters align with federal standards. While we don't handle grant applications directly, we provide all the necessary documentation for your shelter's compliance.
-*   **Certified Installations:** Our team is licensed and insured, ensuring that every above-ground safe room, underground storm shelter, or garage floor shelter is installed precisely according to manufacturer specifications and federal guidelines. This is crucial for both your safety and any potential grant reimbursement.
+ This is crucial for both your safety and any potential grant reimbursement.
 *   **Transparent Pricing:** We offer free written estimates, detailing all costs involved. This transparency helps you plan your budget and understand the investment, whether or not you secure grant funding.
 *   **Local Understanding:** We serve Grayson, Fannin, and Cooke counties, including Sherman, Denison, Pottsboro, Whitesboro, Van Alstyne, and Gunter. We understand the specific weather patterns and community needs of our area.
 
-Choosing Texoma Storm Shelters means you are partnering with a company dedicated to your family's safety. We stand by the quality and integrity of our installations, providing you with a robust, reliable defense against severe weather. Our emergency line is also available for severe weather and storm shelter installation inquiries, providing timely support when you need it most. We believe that every North Texas family deserves access to the highest standard of protection, and we are here to make that a reality.
+Choosing Texoma Storm Shelters means you are partnering with a company dedicated to your family's safety. We stand by the quality and integrity of our installations, providing you with a robust, reliable defense against severe weather. We believe that every North Texas family deserves access to the highest standard of protection, and we are here to make that a reality.
 
 ## Frequently Asked Questions
 

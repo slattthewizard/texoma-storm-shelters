@@ -10,13 +10,13 @@ tag: "Storm Protection"
 subtitle: "In North Texas, where severe thunderstorms and tornadoes can strike with little warning, a storm shelter isn't just a convenience—it's a critical investment in your family's safety."
 canonical: "https://texomatornadoshelters.com/blog/hiring-storm-shelter-contractor/"
 faq:
-  - question: "### How long does a typical storm shelter installation take?"
+  - question: "How long does a typical storm shelter installation take?"
     answer: "For residential storm shelters, installation typically takes 1 to 3 days, depending on the type of shelter and site conditions. Underground shelters may require more time for excavation and concrete work, while an above-ground safe room might be completed faster if the concrete slab is already prepared. Your installer should provide a clear timeline in your written estimate."
-  - question: "### Do I need a permit for a storm shelter in Grayson County?"
+  - question: "Do I need a permit for a storm shelter in Grayson County?"
     answer: "Yes, in Grayson County and most surrounding areas, a building permit is generally required for storm shelter installation. This ensures the shelter meets local safety and construction codes. A reputable installer like Texoma Storm Shelters will handle the permit application process on your behalf, coordinating with the appropriate local authorities."
-  - question: "### What's the difference between a storm shelter and a safe room?"
+  - question: "What's the difference between a storm shelter and a safe room?"
     answer: "While often used interchangeably, \"safe room\" typically refers to an above-ground, reinforced room or structure, often integrated into a home or garage, designed to withstand tornado forces. A \"storm shelter\" can be either above-ground or underground. Both must meet stringent impact and wind load standards, such as FEMA P-320 or ICC 500, to provide near-absolute protection during severe weather events."
-  - question: "### How much does a storm shelter really cost in North Texas?"
+  - question: "How much does a storm shelter really cost in North Texas?"
     answer: "The cost of a residential storm shelter in North Texas can vary widely, typically ranging from $4,000 to $12,000 or more. Factors influencing this cost include the shelter type (underground, above-ground, garage floor), its size and capacity, the materials used, and any site-specific installation challenges. Texoma Storm Shelters offers free, written estimates to provide accurate pricing for your specific project."
 ---
 In North Texas, where severe thunderstorms and tornadoes can strike with little warning, a storm shelter isn't just a convenience—it's a critical investment in your family's safety. The decision to install a storm shelter is significant, but equally important is selecting the right professional for the job. **Hiring a storm shelter contractor** requires careful consideration to ensure your shelter meets life-safety standards and provides the protection you expect.
@@ -94,19 +94,6 @@ Here's a general cost comparison to help you budget for different types of resid
 
 *Note: These are estimated ranges. Actual costs vary based on specific features, site conditions, and current material prices. Always request a free, written estimate for accurate pricing.*
 
-## Local Case Studies: Texoma Storm Shelters in Action
-
-At Texoma Storm Shelters, we believe in practical, real-world solutions. Here are a few examples of how we've helped families in North Texas secure their safety:
-
-### Case Study 1: Sherman Family's Underground Shelter
-After a close call with a powerful storm near Lake Texoma, a family in Sherman realized the immediate need for reliable protection. They wanted a discreet solution that wouldn't impact their backyard aesthetics but would provide absolute safety. Texoma Storm Shelters installed an 8-person underground steel shelter in their backyard, strategically placed for easy, safe access. The total cost for this FEMA P-320 compliant installation was approximately **$6,200**. The family now has peace of mind, knowing they have a designated safe place during tornado warnings, just minutes from their back door. Learn more about options in your city on our /storm-shelters-sherman-tx/ page.
-
-### Case Study 2: Denison Homeowner's Accessible Safe Room
-A retired couple in Denison sought an accessible storm shelter within their home due to limited mobility, needing quick access during tornado warnings. They wanted a safe room that could also serve as a secure storage area. We designed and installed a custom 4x6 steel above-ground safe room inside their garage. This unit was securely anchored to the concrete slab, meeting stringent ICC 500 standards for missile impact and wind resistance. The installation cost for this accessible, multi-purpose safe room was around **$8,500**. The couple now enjoys the convenience of immediate shelter without having to venture outside, ensuring their safety and comfort during severe weather. Explore above-ground options at /above-ground-safe-rooms/.
-
-### Case Study 3: Van Alstyne New Build with Garage Floor Shelter & Rebate
-A family building a new home in Van Alstyne wanted integrated storm protection from the outset and were keen to explore any available cost-saving programs. Texoma Storm Shelters coordinated with their home builder to install a garage floor storm shelter during the construction phase. This ensured seamless integration, making the shelter almost invisible when not in use. We also assisted the family in navigating the Grayson County Storm Shelter Rebate program, helping them successfully secure a **$3,000 rebate** on their installation. The total cost for the shelter was $5,500 before the rebate, making their final out-of-pocket expense significantly lower. They now have a safe, discreet shelter that complements their new home, with the added benefit of substantial savings. See more about garage floor options at /garage-floor-shelters/ and local information at /storm-shelters-van-alstyne-tx/.
-
 ## The Installation Process: What a Reputable Storm Shelter Contractor Delivers
 
 When **hiring a storm shelter contractor**, understanding their installation process is crucial. A professional, transparent approach ensures your shelter is built to last and provides maximum protection.
@@ -143,7 +130,7 @@ Choosing a storm shelter is a decision rooted in safety and peace of mind. The p
 
 Texoma Storm Shelters is not just an installer; we are a life-safety expert for North Texas. We live and work in this community, and we are committed to providing our neighbors with the highest quality, most reliable storm shelters available. Our straightforward North Texas tone, practical advice, and transparent approach ensure you get exactly what you need to protect your family.
 
-Ready to protect your home or business with a certified storm shelter? Call Texoma Storm Shelters at (903) 884-7210 or email info@texomatornadoshelters.com for expert guidance and a transparent quote.
+Ready to protect your home or business with a certified storm shelter? Call Texoma Storm Shelters at (903) 884-7210 for expert guidance and a transparent quote.
 
 ## Frequently Asked Questions
 

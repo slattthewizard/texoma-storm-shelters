@@ -27,7 +27,7 @@ Texoma Storm Shelters specializes in both scenarios, providing expert guidance a
 
 Tornadoes are a serious threat in our region. In 2023 alone, Texas experienced 139 confirmed tornadoes, making it the state with the highest number nationwide. For residents in the Texoma area, a storm shelter is not a luxury, but a vital life-safety component. Whether you are laying the foundation for a dream home or looking to upgrade your current residence, integrating a certified storm shelter provides an unparalleled level of protection against the destructive forces of an EF5 tornado. This proactive measure can mean the difference between life and death during severe weather events.
 
-Considering a storm shelter early in your home building or renovation plans allows for more seamless integration and often more cost-effective solutions. We offer free written estimates and operate an emergency line for severe weather and storm shelter installation, understanding the urgency homeowners feel. Don't wait until a storm is on the horizon to secure your family's safety. Contact us today for a free consultation: (903) 884-7210.
+Considering a storm shelter early in your home building or renovation plans allows for more seamless integration and often more cost-effective solutions. Don't wait until a storm is on the horizon to secure your family's safety. Contact us today for a free consultation: (903) 884-7210.
 
 ## Planning for a New Build Storm Shelter: Integration from the Ground Up
 
@@ -75,7 +75,7 @@ The installation process for a storm shelter varies significantly between a new 
 *   **Disruption:** Some temporary disruption to the home or yard is likely, including noise and dust.
 *   **Flexibility:** Limited by existing home layout and foundation, but many options remain viable.
 
-Regardless of the scenario, Texoma Storm Shelters adheres to strict safety protocols. We are licensed and insured, ensuring every installation meets or exceeds industry standards. Our goal is to provide a robust, reliable shelter that you can trust when it matters most. For more details on the installation process, you can explore our blog on [/blog/storm-shelter-installation-cost-factors/](/blog/storm-shelter-installation-cost-factors/).
+Regardless of the scenario, Texoma Storm Shelters adheres to strict safety protocols. Our goal is to provide a robust, reliable shelter that you can trust when it matters most. For more details on the installation process, you can explore our blog on [/blog/storm-shelter-installation-cost-factors/](/blog/storm-shelter-installation-cost-factors/).
 
 ## Cost and Value: New Build vs. Retrofit Storm Shelter Investment
 
@@ -94,21 +94,6 @@ Here's a general comparison of cost considerations:
 | **Finish Work**           | Seamless integration with new home finishes.             | Patching and matching existing finishes may be needed.     |
 
 While the initial outlay for a new build shelter might be part of a larger construction loan, retrofit costs are typically a standalone expense. However, both options offer significant value. A certified storm shelter not only provides safety but can also increase your home's resale value and potentially qualify you for insurance discounts. Many homeowners also find that the peace of mind alone is priceless. For a deeper dive into financial aspects, see our [/blog/storm-shelter-cost-guide/](/blog/storm-shelter-cost-guide/).
-
-## Texoma Storm Shelters: Local Case Examples and Solutions
-
-We've helped countless families and businesses across Grayson, Fannin, and Cooke counties secure their properties. Here are a few examples showcasing the different approaches to storm shelter installation:
-
-**Case Example 1: New Build in Sherman, TX**
-A family building a custom home just north of Sherman, TX, wanted an easily accessible shelter. They opted for an [underground storm shelter](/underground-storm-shelters/) installed directly into their garage slab during the initial construction phase. Our team coordinated with their general contractor to pour the shelter's concrete foundation as part of the overall garage slab. This allowed for seamless integration, and the total cost for the 6'x8' shelter, including installation, was approximately $6,200. The homeowners appreciated avoiding disruption after moving in and having it ready before they even unpacked.
-
-**Case Example 2: Retrofit in Van Alstyne, TX**
-After a strong spring storm passed near Van Alstyne, TX, a homeowner decided it was time to add a shelter to their existing home. They had limited yard space but a spacious two-car garage. We installed a 5'x7' [garage floor shelter](/garage-floor-shelters/). Our crew carefully cut and removed a section of their existing concrete slab, excavated the area, and installed the pre-fabricated steel shelter, re-pouring the concrete to be flush with the surrounding floor. The installation took three days, and the total cost was around $4,500. This family was also able to apply for a local rebate program, which helped offset a portion of their investment.
-
-**Case Example 3: Commercial Safe Room in Denison, TX**
-A small business in Denison, TX, located in an older commercial building, needed a safe room for their employees. They chose an [above-ground safe room](/above-ground-safe-rooms/) that could be installed within an existing storage area. Our team installed a custom 8'x10' steel safe room, anchored directly to the concrete slab and bolted to structural walls. This provided a secure, code-compliant shelter without extensive structural modifications to the building. The project cost was approximately $9,000, and the business owner was able to claim a $3,000 rebate through a regional grant program for commercial hardening, significantly reducing their out-of-pocket expense.
-
-These examples illustrate our flexibility and commitment to finding the right solution for every client, whether it's a new home or an established property.
 
 ## Navigating Standards, Permits, and Rebates for Your Shelter
 

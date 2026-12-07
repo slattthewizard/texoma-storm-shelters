@@ -17,7 +17,7 @@ faq:
   - question: "Do storm shelters require permits in North Texas?"
     answer: "Yes, most municipalities in Grayson, Fannin, and Cooke counties require permits for storm shelter installation to ensure they meet local building codes and safety regulations. Texoma Storm Shelters will guide you through the permitting process, assisting with documentation and ensuring your installation complies with all local requirements in cities like Sherman, Denison, and Van Alstyne."
   - question: "Can I get a storm shelter installed quickly during severe weather?"
-    answer: "While Texoma Storm Shelters offers an emergency line for severe weather and storm shelter installation support, proactive planning is always recommended. Our ability to perform immediate installations during or directly before a severe weather event is limited by safety concerns, current demand, and weather conditions. We prioritize scheduled installations to ensure quality and safety. ---"
+    answer: "Our ability to perform immediate installations during or directly before a severe weather event is limited by safety concerns, current demand, and weather conditions. We prioritize scheduled installations to ensure quality and safety."
 ---
 North Texas faces a significant threat from severe weather, with tornadoes being a constant concern for residents across Grayson, Fannin, and Cooke counties. Protecting your family and property with a reliable storm shelter is a critical investment. One of the first questions homeowners and businesses ask is, "How much does a storm shelter cost in North Texas?" The answer isn't always simple, as prices vary widely based on shelter type, size, features, and installation complexity.
 
@@ -34,7 +34,7 @@ The investment in a storm shelter is an investment in life safety, offering peac
 *   **Features and Customizations:** Basic shelters provide essential protection, but additional features can enhance comfort and functionality. These might include enhanced ventilation systems, specialized seating, battery-powered lighting, electrical outlets, or custom interior finishes.
 *   **Location within North Texas:** While overall costs are similar across Grayson, Fannin, and Cooke counties, minor variations might occur due to local permitting fees or specific site conditions in cities like Sherman, Denison, or Van Alstyne.
 
-Choosing the right shelter involves balancing your budget with your family's needs and specific property conditions. For a precise estimate tailored to your property in Sherman or anywhere in North Texas, contact us for a free written estimate at (903) 884-7210 or email info@texomatornadoshelters.com. We are licensed and insured, ensuring professional and reliable service.
+Choosing the right shelter involves balancing your budget with your family's needs and specific property conditions. For a precise estimate tailored to your property in Sherman or anywhere in North Texas, contact us for a free written estimate at (903) 884-7210.
 
 ## Types of Storm Shelters and Their Investment
 
@@ -85,48 +85,6 @@ For businesses, schools, or public facilities in North Texas, commercial storm s
 *   **Cost:** Due to their scale, custom nature, and stringent requirements, commercial storm shelters represent a significantly higher investment than residential units, often ranging from tens of thousands to hundreds of thousands of dollars. We can provide detailed proposals for these large-scale projects on our /commercial-storm-shelters/ page.
 
 Remember, every installation is unique. We provide free written estimates after a thorough site assessment to give you an accurate understanding of your specific storm shelter cost in North Texas.
-
-## Real-World Storm Shelter Cost Examples in Texoma & North Texas
-
-To give you a clearer picture of what to expect, here are a few realistic examples of storm shelter costs for residents in the Texoma and North Texas area, including specific communities we serve.
-
-### Case Example 1: Sherman Family's Underground Shelter
-
-In late May, after a series of severe storm warnings impacted Grayson County, a family of five in Sherman, TX, decided it was time to invest in an outdoor underground storm shelter. They wanted maximum protection and a dedicated space away from their home.
-
-*   **Location:** Sherman, TX
-*   **Shelter Type:** 6x8 ft steel underground storm shelter
-*   **Capacity:** Designed for 6-8 people
-*   **Installation:** Installed in their backyard, requiring standard excavation, concrete collar, and backfilling.
-*   **Total Cost:** Approximately $6,200. This included the shelter unit, delivery, excavation, concrete work, professional installation, ventilation system, and built-in seating. The installation took two days.
-
-This investment provided them with a robust, below-grade sanctuary, offering peace of mind through subsequent tornado watches and warnings that are common in our area.
-
-### Case Example 2: Denison Homeowner's Accessible Above-Ground Safe Room
-
-A couple in Denison, TX, with mobility concerns, sought an easily accessible storm shelter. They chose an above-ground safe room to be placed inside their garage, near the entry to their home, after experiencing a close call with a rapidly forming storm in Fannin County.
-
-*   **Location:** Denison, TX
-*   **Shelter Type:** 4x6 ft steel above-ground safe room
-*   **Capacity:** Designed for 4-5 people
-*   **Installation:** Bolted securely to their existing concrete garage slab. No excavation was required.
-*   **Total Cost:** Approximately $4,500. This price covered the ICC 500 certified steel safe room, a heavy-duty ballistic door with a three-point locking system, professional anchoring, and a fresh air vent. Installation was completed in less than a day.
-
-This option provided them with immediate, easy access to certified protection without needing to navigate stairs or outdoor elements during a storm.
-
-### Case Example 3: Van Alstyne Family's Rebate Success
-
-A family in Van Alstyne, TX, decided on a garage floor shelter for its discreet placement and convenient access. Their initial quoted storm shelter cost was around $7,000 for a 4x6 ft unit.
-
-*   **Location:** Van Alstyne, TX
-*   **Shelter Type:** 4x6 ft garage floor storm shelter
-*   **Capacity:** Designed for 4-6 people
-*   **Installation:** Included cutting the existing garage slab, pouring a new foundation, setting the shelter, and installing the flush-mount lid.
-*   **Initial Cost:** Approximately $7,000.
-*   **Rebate Received:** The family successfully applied for a local or state-level rebate program (such as those sometimes offered through FEMA-funded grants managed by local emergency management agencies or specific county initiatives, like those in Grayson County). They received a $3,000 rebate.
-*   **Final Out-of-Pocket Cost:** $4,000.
-
-This example highlights the importance of researching available financial assistance. Rebates and grants can significantly reduce your out-of-pocket storm shelter cost in North Texas. We encourage residents to explore options like those detailed in our blog post on /blog/grayson-county-storm-shelter-rebate/.
 
 ## Grants, Rebates, and Financing Options to Manage Your Storm Shelter Cost
 
@@ -184,6 +142,6 @@ Our comprehensive installation cost includes the storm shelter unit itself, prof
 Yes, most municipalities in Grayson, Fannin, and Cooke counties require permits for storm shelter installation to ensure they meet local building codes and safety regulations. Texoma Storm Shelters will guide you through the permitting process, assisting with documentation and ensuring your installation complies with all local requirements in cities like Sherman, Denison, and Van Alstyne.
 
 ### Can I get a storm shelter installed quickly during severe weather?
-While Texoma Storm Shelters offers an emergency line for severe weather and storm shelter installation support, proactive planning is always recommended. Our ability to perform immediate installations during or directly before a severe weather event is limited by safety concerns, current demand, and weather conditions. We prioritize scheduled installations to ensure quality and safety.
+ Our ability to perform immediate installations during or directly before a severe weather event is limited by safety concerns, current demand, and weather conditions. We prioritize scheduled installations to ensure quality and safety.
 
 ---

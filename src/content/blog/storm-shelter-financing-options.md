@@ -29,7 +29,7 @@ North Texas, including Sherman, Denison, and the wider Texoma area, lies squarel
 
 The cost of a storm shelter varies depending on the type and size, whether it is an /above-ground-safe-rooms/ or an /underground-storm-shelters/. While some perceive this as a large expense, consider it an investment in your family's future and your property's resilience. Beyond the life-saving aspect, a storm shelter can add value to your home and potentially reduce insurance premiums. Thinking about the long-term benefits can help frame the financial decision.
 
-We believe that every family in our service area—Grayson, Fannin, and Cooke counties—deserves access to robust storm protection. If you are ready to discuss your options and receive a transparent, free written estimate, contact us today at (903) 884-7210 or email info@texomatornadoshelters.com. We are here to help you protect what matters most.
+We believe that every family in our service area—Grayson, Fannin, and Cooke counties—deserves access to robust storm protection. If you are ready to discuss your options and receive a transparent, free written estimate, contact us today at (903) 884-7210. We are here to help you protect what matters most.
 
 ## Exploring Storm Shelter Financing Options for Texoma Residents
 
@@ -38,8 +38,6 @@ Securing a storm shelter for your home in North Texas often requires careful fin
 One common approach is leveraging home equity. A Home Equity Line of Credit (HELOC) or a Home Equity Loan can provide access to funds at competitive interest rates, often tax-deductible. These options use your home as collateral, which typically results in lower rates than unsecured loans. For many Texoma homeowners, this is a practical way to finance a significant home improvement like a storm shelter.
 
 Another popular method for storm shelter financing involves personal loans. These are unsecured loans, meaning they do not require collateral, which can make them quicker to obtain. While interest rates may be higher than secured loans, personal loans offer flexibility in terms and repayment schedules. Many local banks and credit unions in the Sherman and Texoma area offer personal loan products tailored to various needs.
-
-Consider a family in Denison, for example. The Millers wanted to install a /garage-floor-shelters/ costing around $6,200. With limited cash on hand, they opted for a personal loan from a local bank. They secured a loan for the full amount at a 7% interest rate over 3 years, resulting in manageable monthly payments of approximately $193. This allowed them to get their shelter installed quickly, before the peak storm season.
 
 ### Comparing Common Financing Methods
 
@@ -62,8 +60,6 @@ One of the most effective ways to make a storm shelter more affordable is by tak
 Historically, federal programs like FEMA's Hazard Mitigation Grant Program (HMGP) and Pre-Disaster Mitigation (PDM) Grant Program have provided funding to states and local communities for hazard mitigation projects, including storm shelters. While these are not direct grants to individual homeowners, local governments or non-profits may apply for and administer these funds, often resulting in homeowner rebate programs. It is crucial for homeowners in Grayson, Fannin, and Cooke counties to stay informed about local initiatives.
 
 For example, homeowners in Grayson County have sometimes had access to specific rebate programs designed to encourage storm shelter installation. These programs often operate on a first-come, first-served basis and may require shelters to meet strict FEMA P-320 standards. A rebate of $3,000 can make a significant difference, effectively reducing the price of an $8,000 shelter to $5,000. This kind of reduction can make other financing options, like a personal loan, much more manageable. You can often find information about such programs on your county's official website, such as [Grayson County, TX](https://www.graysoncountytx.gov/).
-
-Consider a family in Sherman, living in an older home without a basement. They decided on an /underground-storm-shelters/ costing $7,500. By applying for and receiving a $3,000 county rebate, their out-of-pocket cost dropped to $4,500. They then used a combination of personal savings and a small, short-term loan to cover the remaining amount, achieving critical safety at a much lower personal expense. Staying updated on local rebate opportunities, like those sometimes offered in our area, is vital. We also have a dedicated resource on this topic at /blog/grayson-county-storm-shelter-rebate/.
 
 Texoma Storm Shelters can provide guidance on meeting the necessary specifications for these programs. We install shelters that comply with FEMA P-320 and ICC-500 guidelines, ensuring your investment qualifies for any available assistance. We are happy to provide detailed, transparent estimates that clearly outline the cost, allowing you to easily factor in potential rebates.
 
@@ -151,7 +147,7 @@ Choosing to install a storm shelter is a significant step toward protecting your
 
 Texoma Storm Shelters is your trusted partner in this vital decision. We provide transparent pricing, free written estimates, and expert guidance on choosing the right shelter for your home and needs, whether it's an underground model, an above-ground safe room, or a garage floor shelter. Our installations adhere strictly to FEMA P-320 and ICC-500 standards, ensuring the highest level of protection. You can learn more about our commitment to quality and safety by exploring resources like /blog/fema-p-320-storm-shelter-standards/ and /blog/icc-500-safe-room-requirements/.
 
-Don't wait until the next tornado warning to consider your options. Proactive planning can make all the difference. We are licensed and insured, with an emergency line ready for severe weather and storm shelter installation. Reach out to us today to schedule a consultation and take the first step toward securing your family's safety.
+Don't wait until the next tornado warning to consider your options. Proactive planning can make all the difference. Reach out to us today to schedule a consultation and take the first step toward securing your family's safety.
 
 ## Frequently Asked Questions
 

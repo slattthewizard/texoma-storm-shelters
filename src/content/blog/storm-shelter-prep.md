@@ -15,7 +15,7 @@ faq:
   - question: "What basic supplies should always be in my shelter kit?"
     answer: "Your basic storm shelter kit should include at least 72 hours of non-perishable food and bottled water for each person and pet. Essential items also include a NOAA weather radio with fresh batteries, flashlights with extra batteries, a comprehensive first-aid kit, whistle, dust masks, a wrench or pliers to turn off utilities, cell phone power banks, and any necessary prescription medications. Comfort items like blankets, pillows, and activities for children can also be beneficial."
   - question: "Can Texoma Storm Shelters help with existing shelter maintenance?"
-    answer: "Yes, Texoma Storm Shelters provides professional inspection and maintenance services for existing storm shelters and safe rooms. Our licensed and insured technicians can assess structural integrity, ventilation systems, waterproofing, door mechanisms, and ensure your shelter meets current safety standards like FEMA P-320 and ICC-500. We offer free written estimates for all maintenance and repair work to keep your shelter in optimal condition."
+    answer: "Yes, Texoma Storm Shelters provides professional inspection and maintenance services for existing storm shelters and safe rooms. We offer free written estimates for all maintenance and repair work to keep your shelter in optimal condition."
   - question: "Are there rebates available for storm shelter upgrades in North Texas?"
     answer: "Rebate programs for storm shelters and safe rooms can vary by county and municipality, and they are often subject to funding availability. In Grayson County, for example, there have been programs in the past to assist homeowners with the cost of storm shelters and certain upgrades. It's best to check with your local county emergency management office or visit the official website for your specific county (e.g., https://www.graysoncountytx.gov) for the most current information on available rebates or grant opportunities. Texoma Storm Shelters can also provide guidance on potential rebate programs."
 ---
@@ -82,7 +82,7 @@ Many modern storm shelters, whether they are /above-ground-safe-rooms/ or /under
 
 *   **Battery Backups:** For any powered systems, such as ventilation fans or interior lights, test their battery backups. Ensure batteries are fully charged and replace them according to manufacturer recommendations, typically every 3-5 years.
 *   **Lighting Systems:** Test all interior lights. Consider adding battery-operated LED strips for additional, long-lasting illumination.
-*   **Sump Pump Testing:** As mentioned, regularly testing your sump pump is vital for underground shelters. A family in Denison learned this the hard way last spring. Their underground shelter's sump pump, which had not been tested in years, failed during a heavy rainstorm preceding a tornado warning. Water began to seep in, creating a stressful situation. They quickly called Texoma Storm Shelters, and we replaced their faulty unit with a new, robust pump and a battery backup system for an emergency repair cost of $6,200. This incident highlighted the critical need for routine checks.
+*   **Sump Pump Testing:** As mentioned, regularly testing your sump pump is vital for underground shelters.
 
 Maintaining these systems isn't just about functionality; it's about peace of mind. Knowing that your shelter's air will remain fresh and its interior well-lit can make a significant difference during an already stressful event.
 
@@ -95,8 +95,6 @@ Tornado safety technology and best practices evolve. If your storm shelter is an
 *   **Ventilation Upgrades:** Adding a more powerful, yet quiet, ventilation system can improve air circulation and prevent stuffiness during longer stays. Some systems also include filtration for better air quality.
 *   **Communication Systems:** Integrate a dedicated, weather-resistant communication device, such as a satellite phone or advanced NOAA weather radio that can receive alerts even when cell towers are down.
 *   **Comfort Additions:** Invest in built-in seating, shelving for organized storage, or even a small, battery-powered fan for increased comfort.
-
-A homeowner in Sherman recently decided to upgrade their older safe room after experiencing a close call with a strong storm. Their existing shelter was structurally sound, but they wanted to improve its internal features. Texoma Storm Shelters installed a new, more efficient ventilation system, added reinforced shelving for their emergency supplies, and upgraded their door's sealing mechanism. The total cost for these enhancements was around $4,500, significantly improving the usability and security of their existing safe room. They also explored available rebates for storm shelter upgrades in Grayson County, which can sometimes offset a portion of these costs. For details on potential rebates, check out our guide on /blog/grayson-county-storm-shelter-rebate/.
 
 ## Professional Storm Shelter Inspection and Maintenance Services
 
@@ -111,7 +109,7 @@ While many **storm shelter preparation** tasks can be done by homeowners, there 
 
 ### What a Professional Inspection Covers
 
-Our licensed and insured technicians conduct a multi-point inspection, covering aspects that might be overlooked during a DIY check. This includes:
+ This includes:
 
 *   **Structural Integrity:** A detailed assessment of walls, ceilings, floors, and anchoring systems for any signs of stress or compromise.
 *   **Door and Latch Mechanisms:** Ensuring flawless operation and secure locking, including any internal release mechanisms.
@@ -132,7 +130,7 @@ Here's a comparison of common storm shelter maintenance tasks:
 | **Door/Hatch Function** | Lubricate hinges, test latch. (Low effort, $5-$15) | Adjust alignment, repair/replace faulty mechanisms. (Low effort, $75-$200) | Ensures quick, secure entry/exit.                           |
 | **Emergency Kit**       | Check dates, restock. (Low effort, variable cost)   | Guidance on optimal contents, storage solutions. (Low effort, $0-$50) | Always keep current. Read more at /blog/emergency-kit-storm-shelter/. |
 
-For tasks requiring specialized knowledge or equipment, relying on a licensed and insured professional like Texoma Storm Shelters is the safest and most reliable option. We offer free written estimates for all our services, from routine maintenance to new installations of /garage-floor-shelters/ and beyond.
+ We offer free written estimates for all our services, from routine maintenance to new installations of /garage-floor-shelters/ and beyond.
 
 ## Your Emergency Plan: Beyond the Shelter Itself
 
@@ -163,7 +161,7 @@ Even after the immediate danger passes, the aftermath of a tornado can present n
 
 By integrating these elements into your overall **storm shelter preparation**, you create a robust safety strategy that addresses every phase of a severe weather event. Being prepared means being resilient, and in North Texas, that resilience is key.
 
-As tornado season approaches, don't leave your family's safety to chance. A well-maintained and properly stocked storm shelter is your ultimate protection. Texoma Storm Shelters is proud to be your authoritative life-safety expert in Sherman and across North Texas. We're dedicated to providing practical, reassuring guidance and transparent services. Whether you need a professional inspection, an upgrade, or are considering a new installation, our licensed and insured team is ready to assist. For a free written estimate or to discuss your storm shelter needs, call us at (903) 884-7210 or email info@texomatornadoshelters.com. Stay safe this tornado season.
+As tornado season approaches, don't leave your family's safety to chance. A well-maintained and properly stocked storm shelter is your ultimate protection. Texoma Storm Shelters is proud to be your authoritative life-safety expert in Sherman and across North Texas. We're dedicated to providing practical, reassuring guidance and transparent services. For a free written estimate or to discuss your storm shelter needs, call us at (903) 884-7210. Stay safe this tornado season.
 
 ---
 
@@ -176,7 +174,7 @@ You should conduct a thorough visual inspection of your storm shelter at least o
 Your basic storm shelter kit should include at least 72 hours of non-perishable food and bottled water for each person and pet. Essential items also include a NOAA weather radio with fresh batteries, flashlights with extra batteries, a comprehensive first-aid kit, whistle, dust masks, a wrench or pliers to turn off utilities, cell phone power banks, and any necessary prescription medications. Comfort items like blankets, pillows, and activities for children can also be beneficial.
 
 ### Can Texoma Storm Shelters help with existing shelter maintenance?
-Yes, Texoma Storm Shelters provides professional inspection and maintenance services for existing storm shelters and safe rooms. Our licensed and insured technicians can assess structural integrity, ventilation systems, waterproofing, door mechanisms, and ensure your shelter meets current safety standards like FEMA P-320 and ICC-500. We offer free written estimates for all maintenance and repair work to keep your shelter in optimal condition.
+Yes, Texoma Storm Shelters provides professional inspection and maintenance services for existing storm shelters and safe rooms. We offer free written estimates for all maintenance and repair work to keep your shelter in optimal condition.
 
 ### Are there rebates available for storm shelter upgrades in North Texas?
 Rebate programs for storm shelters and safe rooms can vary by county and municipality, and they are often subject to funding availability. In Grayson County, for example, there have been programs in the past to assist homeowners with the cost of storm shelters and certain upgrades. It's best to check with your local county emergency management office or visit the official website for your specific county (e.g., https://www.graysoncountytx.gov) for the most current information on available rebates or grant opportunities. Texoma Storm Shelters can also provide guidance on potential rebate programs.

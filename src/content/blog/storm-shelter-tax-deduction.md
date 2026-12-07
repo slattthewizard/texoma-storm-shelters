@@ -51,8 +51,6 @@ Let us look at a few hypothetical but realistic examples from our service area t
 
 ### Case 1: Sherman Family with Severe Anxiety
 
-The Miller family in Sherman lives in an area frequently impacted by severe weather warnings. Mrs. Miller suffers from diagnosed severe anxiety and panic attacks, particularly during tornado watches and warnings. Her physician has formally recommended the installation of a safe, designated space to alleviate her symptoms during storm events.
-
 Texoma Storm Shelters installed a FEMA P-320 compliant /above-ground-safe-rooms/ in their garage for $4,500. An independent appraiser determined that this specific improvement added only $500 to the home's market value, given the existing garage structure.
 
 In this scenario, the Millers have a strong case for a medical expense deduction. They have a physician's letter, the shelter directly addresses a diagnosed medical condition, and they can calculate the deductible amount. The potential deductible amount would be $4,500 (cost) minus $500 (increase in home value), equaling $4,000. This $4,000 would then be added to their other qualifying medical expenses for the year, subject to the 7.5% AGI threshold.
@@ -60,8 +58,6 @@ In this scenario, the Millers have a strong case for a medical expense deduction
 If you are considering an above-ground safe room for medical reasons, contact us for a free estimate to discuss your options.
 
 ### Case 2: Denison Couple with Respiratory Issues
-
-Mr. and Mrs. Johnson, an elderly couple in Denison, live near Lake Texoma, an area prone to strong winds and dust during severe storms. Mr. Johnson has a chronic respiratory condition, and his pulmonologist recommended minimizing exposure to airborne debris during high-wind events. The doctor specifically advised creating an enclosed, filtered environment for severe weather.
 
 They chose to install a custom /underground-storm-shelters/ in their backyard, costing $6,200. Due to the nature of the installation and existing landscaping, the appraiser noted a minimal increase of $200 to their property value.
 

@@ -74,23 +74,6 @@ North Texas is characterized by heavy, expansive black clay soils. This soil typ
 
 ---
 
-## 4. Real-World Case Examples Across Texoma
-
-### Case 1: Garage Steel Safe Room in Sherman, TX
-The Miller family recently built a new home in south Sherman near the new high-tech development corridor. Because their house was built on a slab-on-grade foundation with no basement, they needed an accessible solution for their family of five and elderly grandparents:
-- **Selected Model:** 6-person modular steel safe room anchored inside their 3-car garage.
-- **Turnkey Cost:** $5,800 installed.
-- **Rebate Applied:** Grayson County 50% Safe Room Rebate ($2,900 net cost to homeowner).
-- **Outcome:** The unit was bolted down in under 5 hours, providing instant walk-in access without navigating steep stairs during sudden nighttime tornado warnings.
-
-### Case 2: Outdoor Concrete Bunker in Pottsboro, TX
-On a 3-acre lakeside parcel in Pottsboro, the Davis family preferred an outdoor yard shelter that did not consume interior garage parking space:
-- **Selected Model:** 10-person slope-front pre-cast concrete underground shelter.
-- **Turnkey Cost:** $6,900 including backhoe excavation, gravel bedding, crane set, and turf regrading.
-- **Outcome:** The shelter was set into the yard with natural earth berming, providing an exterior safety zone capable of sheltering family and neighbors.
-
----
-
 ## 5. Accessibility and Evacuation Speed
 
 In an actual EF4 or EF5 tornado emergency, warning times can be as short as 8 to 12 minutes. The physical accessibility of your shelter directly impacts your family's safety:

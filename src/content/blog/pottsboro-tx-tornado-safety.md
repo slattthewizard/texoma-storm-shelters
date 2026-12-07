@@ -37,7 +37,7 @@ A well-practiced tornado safety plan is your family's best defense. It should be
 
 Your plan should also include designated meeting points. Have one indoor meeting point, such as your storm shelter, and one outdoor meeting point a safe distance from your home in case your home is damaged. Ensure every family member knows both locations. Practice your plan regularly, at least twice a year, so that everyone knows exactly what to do when a warning is issued. This practice reduces panic and improves response time.
 
-Communication is another vital component. Establish a family contact person who lives out of state. If local phone lines are overwhelmed after a storm, it can be easier to make long-distance calls. Everyone in the family should know this contact's phone number. Additionally, discuss with neighbors how you can assist each other, especially if someone in your household has special needs. For a free written estimate on a storm shelter solution that fits your Pottsboro home, call us at (903) 884-7210 or email info@texomatornadoshelters.com.
+Communication is another vital component. Establish a family contact person who lives out of state. If local phone lines are overwhelmed after a storm, it can be easier to make long-distance calls. Everyone in the family should know this contact's phone number. Additionally, discuss with neighbors how you can assist each other, especially if someone in your household has special needs. For a free written estimate on a storm shelter solution that fits your Pottsboro home, call us at (903) 884-7210.
 
 ## Choosing the Right Storm Shelter for Pottsboro: Above-Ground vs. Underground
 
@@ -76,12 +76,6 @@ These standards are not just recommendations; they are critical benchmarks for s
 
 The decision to install a storm shelter is a significant one, often driven by personal experience or a strong desire for peace of mind. Here are a few examples of how Texoma residents have invested in their safety:
 
-*   **Sherman Family's Underground Shelter:** After experiencing a close call with a tornado warning in 2023, a family in Sherman, TX, decided to install an underground storm shelter in their backyard. The installation, including excavation and concrete work, cost approximately $6,200. This shelter provides a secure refuge for their family of five, accessible within seconds when severe weather threatens. They report a significant reduction in anxiety during storm season.
-*   **Denison Homeowner's Above-Ground Safe Room:** A retired couple in Denison, TX, chose an above-ground safe room installed in their garage. This option was ideal due to mobility concerns, allowing them easy access without navigating steps. The 4x6 foot steel safe room, rated for EF5 tornadoes, cost them about $4,500. They were also able to apply for a local rebate program, which helped offset a portion of the cost.
-*   **Pottsboro Family's Garage Floor Shelter with Rebate:** A family in Pottsboro, TX, opted for a garage floor shelter, valuing its discreet design and accessibility. The installation involved cutting into their existing garage slab and integrating a durable, steel-lined shelter that sits flush with the floor. This project cost around $5,800. Fortunately, they were eligible for a $3,000 rebate from a Grayson County storm shelter program, significantly reducing their out-of-pocket expense. This rebate made a certified, life-saving shelter much more attainable. For more information on potential savings, visit our page on [Grayson County storm shelter rebate](/blog/grayson-county-storm-shelter-rebate/).
-
-These examples highlight the practical application of storm shelters in our local communities. They also demonstrate the varying costs and the potential for financial assistance through rebate programs. Our team can help you navigate these options for your Pottsboro property.
-
 ## Beyond the Shelter: Your Emergency Kit and Drills for Pottsboro Tornado Safety
 
 While a storm shelter provides the ultimate physical protection, its effectiveness is maximized when combined with a well-stocked emergency kit and regular drills. Your emergency kit should be easily accessible and stored inside your storm shelter or in a designated, quickly reachable location near your safe area.
@@ -113,11 +107,11 @@ Understand your home's utility shut-off points. Knowing how to turn off gas, wat
 
 ## Texoma Storm Shelters: Your Trusted Source for Tornado Safety in Pottsboro
 
-Texoma Storm Shelters is your local, reliable partner for enhancing tornado safety in Pottsboro, TX. We are a licensed and insured company dedicated to providing high-quality, certified storm shelters and safe rooms. Our commitment to transparent pricing and accurate information means you receive a free written estimate without hidden costs. We guide you through the process, from choosing the right shelter type to understanding installation and potential rebates.
+Texoma Storm Shelters is your local, reliable partner for enhancing tornado safety in Pottsboro, TX. Our commitment to transparent pricing and accurate information means you receive a free written estimate without hidden costs. We guide you through the process, from choosing the right shelter type to understanding installation and potential rebates.
 
 Our team has deep knowledge of FEMA P-320 and ICC 500 standards, ensuring every installation offers superior protection. We serve Sherman, Denison, Pottsboro, Whitesboro, Van Alstyne, Gunter, and the wider Texoma and North Texas region, understanding the specific needs of our local communities. Whether you are looking for an above-ground safe room, an underground shelter, or a garage floor solution, we have options to fit your needs and budget.
 
-Do not wait for the next storm season to begin. Proactive preparation is the key to safeguarding your family's lives. Contact us today for a free estimate and let us help you build a robust plan for tornado safety in Pottsboro, TX. Our emergency line is also available for urgent inquiries during severe weather events. Call us at (903) 884-7210 or send an email to info@texomatornadoshelters.com to start your journey toward enhanced storm preparedness.
+Do not wait for the next storm season to begin. Proactive preparation is the key to safeguarding your family's lives. Contact us today for a free estimate and let us help you build a robust plan for tornado safety in Pottsboro, TX. Call us at (903) 884-7210 to start your journey toward enhanced storm preparedness.
 
 ## Frequently Asked Questions
 
