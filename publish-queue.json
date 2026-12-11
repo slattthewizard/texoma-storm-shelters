@@ -401,7 +401,8 @@
   },
   {
     "draft": "drafts/tornado-emergency-vs-pds-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-11T07:30:05.261398Z"
   },
   {
     "draft": "drafts/tornado-vs-straight-line-winds-2026-11-23.md",
