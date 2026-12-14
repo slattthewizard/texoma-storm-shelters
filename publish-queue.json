@@ -416,7 +416,8 @@
   },
   {
     "draft": "drafts/shipping-container-storm-shelter-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-14T05:29:50.550687Z"
   },
   {
     "draft": "drafts/storm-shelter-for-renters-2026-11-23.md",
